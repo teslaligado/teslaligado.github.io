@@ -6,8 +6,32 @@
   <atom:link href="https://teslaligado.pt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notícias Tesla, atualizações de software e TAD (ex-FSD) na Europa, em português.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Fri, 27 Nov 2026 09:28:28 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 08:46:09 GMT</lastBuildDate>
   <image><url>https://teslaligado.pt/logo.png</url><title>TeslaLigado</title><link>https://teslaligado.pt/</link></image>
+  <item>
+    <title>Bruxelas dá o projeto de decisão sobre o TAD como provável em dezembro</title>
+    <link>https://teslaligado.pt/artigos/comissao-projeto-decisao-tad-dezembro-2026-44-3-1-presenca-passageiros.html</link>
+    <guid isPermaLink="true">https://teslaligado.pt/artigos/comissao-projeto-decisao-tad-dezembro-2026-44-3-1-presenca-passageiros.html</guid>
+    <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+    <category>TAD</category>
+    <category>TCMV</category>
+    <category>Atualizações</category>
+    <category>Portugal</category>
+    <enclosure url="https://teslaligado.pt/img/artigos/comissao-projeto-decisao-tad-dezembro-2026-44-3-1-presenca-passageiros.webp" type="image/webp" length="114812"/>
+    <description>Carta da Comissão de 25/11 fala num projeto de decisão sobre o TAD (ex-FSD) «likely» em dezembro. As notas da 2026.44.3.1 incluem a User Presence Detection.</description>
+    <content:encoded><![CDATA[<p>Numa carta assinada a 25 de novembro, divulgada a 30, a Comissão Europeia escreveu que o projeto de decisão sobre o Tesla Assisted Driving, o TAD (ex-FSD), é «likely to be submitted to the Technical Committee Motor Vehicles in December». Nas notas oficiais da atualização 2026.44.3.1, publicadas pelo Not a Tesla App, aparece também uma função nova, a «User Presence Detection», que mantém o carro ligado quando há passageiros na cabina. Uma coisa é política europeia, a outra é software, mas as duas mexem com o que podes esperar do teu carro nas próximas semanas.</p>
+<h2>A carta da Comissão: um projeto de decisão «likely» em dezembro</h2>
+<p>A carta, com a referência Ares(2026)11064799 de 27 de novembro, foi assinada a 25 de novembro pelo chefe de unidade da Comissão Mark Nicklas e partilhada no X a 30 de novembro pelo @TADWatcherDE, com uma fotografia do documento, que consultámos. O Not a Tesla App também a relatou no mesmo dia. A Comissão escreve que o TAD está a ser analisado ao abrigo do artigo 39.º das regras europeias de homologação, o Regulamento (UE) 2018/858, que permite aprovar sistemas baseados em tecnologias ou conceitos novos que não são plenamente compatíveis com o quadro regulamentar em vigor, desde que se demonstre um nível de segurança equivalente. E acrescenta que «all parties have acknowledged that modifications to the system are necessary in order to address some safety-related concerns».</p>
+<p>Os Países Baixos enviaram a 10 de novembro, à Comissão e aos Estados-membros, uma lista dessas alterações, e o projeto de decisão de execução está a ser preparado com base nela. A carta não diz o que a lista contém. A data de 15 de dezembro e a «possível votação» já estavam na agenda do comité, noticiada a 27 de novembro; o que a carta acrescenta é a frase sobre o projeto de decisão.</p>
+<p>Como complemento, o regulador neerlandês RDW disse à BNR, em emissão de 28 de novembro, que não houve «incidentes relevantes» em que tivesse de intervir desde a aprovação de abril. Quem o diz é Bernd van Nieuwenhoven, responsável pelas homologações de tipo do RDW. A frase não inclui números de acidentes nem de intervenções de condutores, por isso não prova que não houve acidentes.</p>
+<h2>A 2026.44.3.1 inclui a «User Presence Detection»</h2>
+<p>Nas notas de versão publicadas pelo Not a Tesla App, a função vem assim: «Your Tesla will now stay on when passengers remain in the cabin, even if no key is detected.» Ou seja, o carro fica ligado mesmo sem chave detetada. A mesma nota diz que os dados da cabina são tratados localmente e não são enviados para a Tesla, e avisa: «Never leave a child unattended in your vehicle.» O rótulo da nota é «Available Worldwide», para Model S, 3, X, Y e Cybertruck, mas é o rótulo da página do Not a Tesla App, não a confirmação de que a função já está num carro português. A nota não detalha o que acontece às portas ou aos ecrãs, e não vamos adivinhar.</p>
+<p>É importante distinguir a versão da função. Na manhã de 1 de dezembro, o Not a Tesla App mostrava a versão em 612 carros, cerca de 5% da frota que acompanha. O Teslascope, na mesma manhã, tinha instalações registadas em vários países, com maior peso nos Estados Unidos, na Alemanha, no Reino Unido, em França e na Suíça. A 30 de novembro, a CarSauce escreveu que a função em si tinha sido registada em concreto num Model Y de nova geração na Alemanha; na manhã de 1 de dezembro, o Teslascope associava a mesma função ao Model Y (AI4) em mais do que um país.</p>
+<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
+<p>O TAD continua sem aprovação em Portugal. A carta da Comissão dá um calendário, não um resultado: o projeto de decisão é provável em dezembro, e o sim ou o não só se saberá quando o comité votar, se votar. Os países que já aprovaram e os votos que faltam estão no <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia sobre o TAD em Portugal</a>.</p>
+<p>Se o teu carro receber a 2026.44.3.1, vê nas notas da versão, no ecrã, se a «User Presence Detection» vem incluída, em vez de dares a função por garantida. E, com ou sem ela, não deixes crianças sozinhas no carro, como a nota avisa.</p>
+<p>As matrículas de novembro em Portugal ainda não tinham sido divulgadas pela ACAP na manhã de 1 de dezembro.</p>]]></content:encoded>
+  </item>
   <item>
     <title>Bruxelas admite votar o TAD a 15 de dezembro e a Guarda reabre com 500 kW</title>
     <link>https://teslaligado.pt/artigos/tcmv-possivel-votacao-tad-guarda-reabre-500-kw-atualizacao-2026-44-3-1.html</link>
@@ -524,28 +548,6 @@
 <p>Não convém confundir isto com o FSD Supervised (hoje TAD), ainda pendente de aprovação na Europa: são sistemas e calendários diferentes, e nada aqui muda a votação europeia marcada para dezembro.</p>
 <h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
 <p>Nenhuma destas notícias muda o que o teu carro faz na estrada esta semana. Os mapas próprios são, por agora, uma intenção anunciada em chamada de resultados, sem data para a Europa nem para o FSD Supervised que Portugal ainda espera. O Roadster já é uma possibilidade real para quem tiver 50.000 € ou 250.000 € disponíveis e paciência até 2028, mas continua a ser conversa para muito poucos. E a condução sem supervisão de 2027 é, por agora, só para quem vive numa das seis cidades americanas onde o Robotaxi já circula, não para quem conduz em Portugal. O que vale a pena seguir continua a ser a mesma data de sempre: a votação europeia de dezembro, essa sim com efeito direto no FSD Supervised por aqui.</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Giga Berlim bate recorde de produção, e o Robotaxi pode ganhar carros de donos</title>
-    <link>https://teslaligado.pt/artigos/giga-berlim-recorde-producao-robotaxi-donos.html</link>
-    <guid isPermaLink="true">https://teslaligado.pt/artigos/giga-berlim-recorde-producao-robotaxi-donos.html</guid>
-    <pubDate>Sat, 24 Oct 2026 08:00:00 GMT</pubDate>
-    <category>FSD</category>
-    <category>Europa</category>
-    <category>Portugal</category>
-    <category>Vendas</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/giga-berlim-recorde-producao-robotaxi-donos.webp" type="image/webp" length="48442"/>
-    <description>A fábrica de Grünheide atingiu 7.000 Model Y numa semana, o novo máximo da fábrica Tesla na Europa, com uma segunda unidade já em preparação. Nos EUA, código da app do Robotaxi sugere que donos vão poder juntar os seus carros à frota a partir de 2027.</description>
-    <content:encoded><![CDATA[<p>A fábrica de Grünheide, perto de Berlim, construiu 7.000 Model Y numa única semana, o novo máximo da única fábrica de veículos que a Tesla tem na Europa, anunciado pela própria marca a 23 de outubro. Do outro lado do Atlântico, código encontrado na app do Robotaxi sugere que a Tesla está a preparar um programa para donos juntarem os seus próprios carros à frota, ainda sem confirmação oficial nem data certa.</p>
-<h2>Giga Berlim bate recorde, e já há plano para uma segunda fábrica</h2>
-<p>A Tesla anunciou a 23 de outubro, pela conta Tesla Manufacturing no X, que a fábrica de Grünheide atingiu 7.000 unidades do Model Y numa única semana, um novo máximo depois dos 6.000 por semana alcançados no início de 2024 e dos 4.000 de fevereiro de 2023. É cerca de 50% mais do que a média de aproximadamente 4.700 por semana registada no primeiro trimestre de 2026, quando a fábrica produziu pouco mais de 61.000 veículos. Anualizado, o ritmo de 7.000 por semana equivale a cerca de 364.000 carros por ano, embora a Tesla não tenha dito quanto tempo pretende manter este nível.</p>
-<p>O recorde confirma a <a class="ilink" href="https://teslaligado.pt/artigos/giga-berlim-expansao-fsd-nome-manuais-portugueses.html">subida de produção que já estava em curso desde meados de outubro</a>, depois de a fábrica ter passado os 750.000 veículos construídos em maio e de a Tesla ter anunciado então um reforço de 20% na capacidade, com mais contratações e turnos extra. Segundo a consultora Dataforce, o Model Y foi o elétrico mais vendido na Europa entre janeiro e julho de 2026, com 115.957 matrículas, mais 55% do que no mesmo período de 2025, o que ajuda a explicar a pressão para produzir mais. Para já, a Tesla continua a preparar uma segunda fábrica em Grünheide, com mais do dobro do espaço da atual, segundo a rádio alemã rbb: o pedido parcial de licenciamento é esperado em dezembro, e a construção só deve arrancar em 2027 na melhor das hipóteses.</p>
-<h2>Donos podem vir a juntar o próprio carro à frota do Robotaxi, mas só nos EUA</h2>
-<p>Uma análise ao código da versão 26.10.0 da app do Robotaxi, feita pela conta @tesla_app_ios no X, encontrou funções que permitem a um dono inscrever o seu próprio carro na frota, identificado pelo número de chassis, com um estado que acompanha cada veículo por fases como &quot;em revisão&quot;, &quot;ativo&quot;, &quot;em viagem&quot; ou &quot;retirado&quot;. Na chamada de resultados do terceiro trimestre, a 21 de outubro, a Tesla disse esperar que os primeiros carros de clientes possam juntar-se à frota por volta do segundo trimestre de 2027, e Ashok Elluswamy, vice-presidente de software de inteligência artificial da marca, resumiu o que falta: integrar os carros dos clientes nas zonas geográficas e na gestão de frota que a Tesla já usa nos seus próprios carros sem condutor.</p>
-<p>Não há, para já, qualquer confirmação oficial da Tesla, nem informação sobre os critérios para um carro poder entrar no programa, a divisão das receitas ou quem responde em caso de acidente. Os únicos sítios nomeados no código são norte-americanos, de Austin à área da baía de São Francisco, e não há nenhuma referência à Europa. Isso não é o mesmo que a Tesla ter dito que o programa fica por lá, mas é tudo o que o código mostra.</p>
-<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
-<p>O recorde de Grünheide não muda o preço nem o prazo de entrega de um Tesla em Portugal esta semana, mas é a melhor notícia possível para quem está a decidir <a class="ilink" href="https://teslaligado.pt/precos-tesla-portugal.html">encomendar um Model Y</a> nos próximos meses: mais capacidade de fábrica tende a traduzir-se em carros disponíveis mais depressa, numa altura em que a procura na Europa continua a crescer com força. Vale a pena acompanhar se a segunda fábrica avança mesmo, porque é ela que decide se esta folga dura ou se volta a apertar a partir de 2027.</p>
-<p>Já o programa de Robotaxi com carros de clientes é, por agora, conversa exclusivamente americana. Mesmo que avance como descrito, continua a depender de uma versão do FSD sem supervisão que ainda nem nos Estados Unidos está livre de restrições, e que está muitos passos atrás da aprovação do <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">FSD Supervised (hoje TAD), que continua pendente em Portugal</a>. Não há, por isso, qualquer razão para esperar isto por aqui a curto prazo.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>
