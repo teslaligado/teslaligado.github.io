@@ -6,8 +6,27 @@
   <atom:link href="https://teslaligado.pt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notícias Tesla, atualizações de software e TAD (ex-FSD) na Europa, em português.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Tue, 01 Dec 2026 21:42:10 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:36:13 GMT</lastBuildDate>
   <image><url>https://teslaligado.pt/logo.png</url><title>TeslaLigado</title><link>https://teslaligado.pt/</link></image>
+  <item>
+    <title>Tesla matricula 1 140 carros em Portugal em novembro, mais 168%</title>
+    <link>https://teslaligado.pt/artigos/tesla-1140-matriculas-portugal-novembro.html</link>
+    <guid isPermaLink="true">https://teslaligado.pt/artigos/tesla-1140-matriculas-portugal-novembro.html</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Matrículas</category>
+    <category>ACAP</category>
+    <category>Portugal</category>
+    <category>Europa</category>
+    <enclosure url="https://teslaligado.pt/img/artigos/tesla-1140-matriculas-portugal-novembro.webp" type="image/webp" length="127354"/>
+    <description>Segundo a Reuters, a ACAP contou 1 140 Tesla matriculados em novembro (+168%). A marca também subiu em França, Espanha, Itália, Dinamarca e Suécia; na Noruega caiu 30%.</description>
+    <content:encoded><![CDATA[<p>A Tesla matriculou 1 140 carros novos em Portugal em novembro, mais 168% do que um ano antes, segundo a Reuters, que cita a ACAP. No mesmo dia, a agência juntou números de outros mercados europeus, com subidas em França, Espanha, Itália, Dinamarca e Suécia, e uma queda de 30% na Noruega.</p>
+<h2>Novembro em Portugal: 1 140 Tesla, mais 168%</h2>
+<p>A Reuters escreveu a 1 de dezembro que a ACAP, a associação do setor automóvel, disse nesse dia que as matrículas de carros novos da Tesla em Portugal subiram 168% em novembro, face ao mesmo mês de 2025, para 1 140 unidades. As matrículas de elétricos ligeiros de todas as marcas subiram 41%. De janeiro a novembro, a Tesla soma 10 813 matrículas, mais 70%, contra um aumento de 49% do total dos elétricos ligeiros.</p>
+<p>Em contas nossas, os 1 140 de novembro são cerca de 2,8 vezes os 412 de outubro, e os 10 813 batem certo com os 9 673 do acumulado até outubro mais os 1 140 do mês (os números de outubro são também da Reuters, com base na ACAP).</p>
+<p>Até à manhã de 2 de dezembro, a ACAP ainda não tinha publicado no site o comunicado de novembro, e não encontrámos a tabela por marca ou por modelo, por isso não sabemos quantos foram Model 3 e Model Y, nem em que lugar a Tesla ficou. A Reuters juntou os dados europeus de 1 de dezembro: França 9 211 (+479%, segundo a PFA), Espanha 3 193 (+110%, ANFAC), Itália 1 832 (+43%, Ministério dos Transportes italiano), Dinamarca 750 (+40%), Suécia 737 (+25%) e Noruega 4 375, menos 30%. A Reuters lembra que estes números surgem depois de subidas fortes em grande parte da Europa ao longo do ano, ajudadas por comparações fáceis com o ano passado, incentivos, combustíveis mais caros e procura resistente por elétricos.</p>
+<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
+<p>As matrículas contam carros novos registados, não encomendas, e a ACAP ainda não mostrou a divisão por modelo, por isso o número de novembro diz que a Tesla vendeu bastante, não que modelo ficou mais fácil. Se estás a decidir encomendar, os passos e os custos estão no <a class="ilink" href="https://teslaligado.pt/comprar-tesla-portugal.html">guia para comprar um Tesla em Portugal</a>.</p>]]></content:encoded>
+  </item>
   <item>
     <title>Bruxelas dá o projeto de decisão sobre o TAD como provável em dezembro</title>
     <link>https://teslaligado.pt/artigos/comissao-projeto-decisao-tad-dezembro-2026-44-3-1-presenca-passageiros.html</link>
@@ -524,30 +543,6 @@
 <p>Cadavez já tinha apresentado uma queixa formal à CADA, a Comissão de Acesso aos Documentos Administrativos, a pedir acesso ao tal parecer. A resposta da CADA, a 22 de outubro, foi que o direito de acesso só cobre documentos que existam, e que por isso não podia intervir de forma útil no caso. Na prática, isto deixa a razão oficial para a recusa portuguesa sem uma base documentada, mesmo que a decisão em si, de esperar pelo quadro europeu, continue válida. O 4gnews levanta ainda um ponto jurídico que ajuda a perceber a discussão: o artigo 39.º do Regulamento Europeu 2018/858 permite que as autoridades de um Estado-membro aceitem, por simples comunicação escrita, uma homologação provisória emitida por outro. A lei europeia não obriga ao reconhecimento automático, mas também não exige que cada país repita testes ou faça a sua própria avaliação. É mais um capítulo do mesmo impasse que <a class="ilink" href="https://teslaligado.pt/artigos/fsd-atualizacao-roadster-velocidade-tesla-club-portugal.html">a Tesla Club Portugal já tinha descrito</a>, com uma reunião cancelada pelo IMT há um mês.</p>
 <h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
 <p>Nada disto aprova o FSD em Portugal esta semana, mas junta-se a duas peças que vale a pena guardar. A Letónia é mais um país a somar à lista antes da votação europeia de dezembro, que Elon Musk já disse esperar que resolva a situação até ao primeiro trimestre de 2027, mas o padrão de anúncios por confirmar mostra que vale sempre a pena esperar pela confirmação oficial antes de festejar. Já a notícia do 4gnews é mais preocupante para quem espera por uma decisão nacional: se o parecer técnico que o Governo citou como razão para recusar o FSD não existe, a base da recusa portuguesa fica mais frágil do que parecia, e abre espaço para que a Iniciativa Liberal ou a Tesla Club Portugal voltem a pressionar por uma resposta mais sólida. Para já, continua a não haver nenhuma funcionalidade adicional para quem já paga a subscrição de 99 euros por mês em Portugal.</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Tesla quer fazer os seus próprios mapas para o FSD, e o Roadster já se reserva em Portugal</title>
-    <link>https://teslaligado.pt/artigos/tesla-mapas-proprios-fsd-roadster-portugal.html</link>
-    <guid isPermaLink="true">https://teslaligado.pt/artigos/tesla-mapas-proprios-fsd-roadster-portugal.html</guid>
-    <pubDate>Sun, 25 Oct 2026 08:00:00 GMT</pubDate>
-    <category>FSD</category>
-    <category>Software</category>
-    <category>Portugal</category>
-    <category>Europa</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tesla-mapas-proprios-fsd-roadster-portugal.webp" type="image/webp" length="91544"/>
-    <description>A Tesla diz que vai construir mapas próprios para o FSD, com inteligência artificial, e o site português já aceita reservas para o novo Roadster, com a versão Rocket de fora.</description>
-    <content:encoded><![CDATA[<p>Esta semana trouxe duas novidades que têm pouco a ver entre si à primeira vista, mas mostram bem onde a Tesla está a investir a cabeça: o software que ainda falta ao FSD, e o carro mais extremo que a marca já fez. A Tesla admitiu, na chamada de resultados do terceiro trimestre, que vai construir os seus próprios mapas para corrigir os erros de rota do FSD, e o site português já aceita reservas para duas das três versões do novo Roadster.</p>
-<h2>Mapas próprios para corrigir os erros de rota do FSD</h2>
-<p>Na chamada de resultados do terceiro trimestre de 2026, a 21 de outubro, o responsável de inteligência artificial da Tesla, Ashok Elluswamy, disse que a empresa está a construir mapas e navegação próprios, com inteligência artificial, porque &quot;não devíamos depender de mapas de terceiros&quot;. A ideia é corrigir queixas antigas dos condutores, como rotas que ninguém escolheria e limites de velocidade mal identificados, com um sistema alimentado pelos dados da frota, que aprende as preferências de cada condutor e responde a comandos de voz.</p>
-<p>É uma reviravolta clara. Em 2015 a Tesla falava em mapas de alta precisão; no Autonomy Day de 2019, Elon Musk chamou-lhes &quot;um erro enorme&quot;, defendendo que o carro devia guiar-se só por câmaras. O plano começa na versão 15 do FSD, a tratar o início e o fim de cada viagem, alargando depois à navegação completa e ao estacionamento. Sem data para a Europa, mas o tema interessa a quem segue <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">a situação do FSD (hoje TAD) em Portugal</a>: um teste independente em Bruxelas já tinha medido o sistema a exceder os 30 km/h em 55% dos troços testados, e parte dessa crítica aponta para erros de navegação e de sinalização.</p>
-<h2>O Roadster já se pode reservar em Portugal, menos a versão Rocket</h2>
-<p>Do lado mais visível, o site português da Tesla já aceita reservas para duas das três versões do <a class="ilink" href="https://teslaligado.pt/artigos/tesla-roadster-revelado-cybercab-paris-ecra-traseiro.html">novo Roadster, revelado em Waco no mês passado</a>. A Performance pede 5.000 € no ato da reserva e mais 45.000 € nos dez dias seguintes, 50.000 € no total. A Thrust, com propulsores de ar comprimido traseiros, sobe para 5.000 € mais 245.000 €, 250.000 € no total. A reserva só é válida depois de recebido o pagamento, cai se o restante não entrar nesses dez dias, e a Tesla avisa que ainda não há reembolsos por alterações.</p>
-<p>De fora fica a Rocket, de um só lugar e pensada para voar, disponível só por convite, sem homologação para a via pública e sem previsão de chegar à maior parte das regiões. Não há data de entrega anunciada para nenhuma versão; a produção continua apontada para 2028.</p>
-<h2>Condução sem supervisão: a Tesla aponta 2027, mas só dentro do Robotaxi</h2>
-<p>Ainda na mesma chamada de resultados, Elluswamy revelou o calendário para o FSD sem qualquer supervisão: o segundo trimestre de 2027, com uma condição importante. O primeiro passo não é dar aos donos um carro que os leva a qualquer lado sozinho, é deixá-los juntar o carro à frota Robotaxi que a própria Tesla gere, e a condução sem supervisão só funciona dentro das zonas onde esse serviço já opera: seis áreas metropolitanas dos Estados Unidos, e nem todas sem condutor de segurança, porque na Califórnia a lei obriga a um. Dentro dessas zonas, o serviço anda a velocidades baixas e quase sempre fora das autoestradas. Até ao fim do trimestre, a frota somava perto de 2 milhões de milhas sem supervisão.</p>
-<p>Não convém confundir isto com o FSD Supervised (hoje TAD), ainda pendente de aprovação na Europa: são sistemas e calendários diferentes, e nada aqui muda a votação europeia marcada para dezembro.</p>
-<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
-<p>Nenhuma destas notícias muda o que o teu carro faz na estrada esta semana. Os mapas próprios são, por agora, uma intenção anunciada em chamada de resultados, sem data para a Europa nem para o FSD Supervised que Portugal ainda espera. O Roadster já é uma possibilidade real para quem tiver 50.000 € ou 250.000 € disponíveis e paciência até 2028, mas continua a ser conversa para muito poucos. E a condução sem supervisão de 2027 é, por agora, só para quem vive numa das seis cidades americanas onde o Robotaxi já circula, não para quem conduz em Portugal. O que vale a pena seguir continua a ser a mesma data de sempre: a votação europeia de dezembro, essa sim com efeito direto no FSD Supervised por aqui.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>
