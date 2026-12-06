@@ -6,7 +6,7 @@
   <atom:link href="https://teslaligado.pt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notícias Tesla, atualizações de software e TAD (ex-FSD) na Europa, em português.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Sun, 06 Dec 2026 19:49:35 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 19:54:41 GMT</lastBuildDate>
   <image><url>https://teslaligado.pt/logo.png</url><title>TeslaLigado</title><link>https://teslaligado.pt/</link></image>
   <item>
     <title>França vai votar a favor do TAD a 15 de dezembro, mas a votação ainda não está garantida</title>
@@ -44,7 +44,7 @@
     <category>TAD</category>
     <category>TCMV</category>
     <category>Musk</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tesla-alemanha-novembro-6292-kba-musk-espera-tad-ue-dezembro.webp" type="image/webp" length="29542"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/tesla-alemanha-novembro-6292-kba-musk-espera-tad-ue-dezembro.webp" type="image/webp" length="24952"/>
     <description>O KBA contou 6 292 Tesla novos na Alemanha em novembro, mais 256,9%. Na assembleia de 3 de dezembro, Musk disse achar provável a aprovação do TAD (ex-FSD) na UE este mês, e acrescentou «hopefully».</description>
     <content:encoded><![CDATA[<p>A Alemanha registou 6 292 Tesla novos em novembro, mais 256,9% do que um ano antes, segundo o Kraftfahrt-Bundesamt (KBA), o regulador alemão. Na assembleia de acionistas de 3 de dezembro, Elon Musk disse achar provável a aprovação europeia do TAD (ex-FSD) este mês, e acrescentou «hopefully». É o que a Tesla diz, e a decisão não é dela.</p>
 <h2>Alemanha: 6 292 Tesla em novembro, mais 256,9%</h2>
@@ -68,7 +68,7 @@
     <category>ACAP</category>
     <category>Portugal</category>
     <category>Europa</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tesla-1140-matriculas-portugal-novembro.webp" type="image/webp" length="127354"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/tesla-1140-matriculas-portugal-novembro.webp" type="image/webp" length="49502"/>
     <description>A ACAP conta 1 233 Tesla matriculados em novembro em Portugal, mais 190,1%. A Reuters tinha avançado 1 140 a 1 de dezembro. A marca também subiu em França, Espanha e Itália; na Noruega caiu 30%.</description>
     <content:encoded><![CDATA[<p>A Tesla matriculou 1 233 carros novos em Portugal em novembro, mais 190,1% do que um ano antes, segundo a ACAP, nos comunicados e na folha por marca datados de 2 de dezembro. A 1 de dezembro, a Reuters, que citava a ACAP, tinha avançado 1 140 matrículas, mais 168%. No mesmo dia 1, a agência juntou números de outros mercados europeus, com subidas em França, Espanha, Itália, Dinamarca e Suécia, e uma queda de 30% na Noruega.</p>
 <p>Atualização de 3 de dezembro (hora de Lisboa): na manhã de 2 de dezembro, quando este artigo foi publicado, a ACAP ainda não tinha o comunicado de novembro no site, e os números de Portugal vinham da Reuters (1 140, mais 168%, e 10 813 no ano, mais 70%). Os documentos oficiais da ACAP, de 2 de dezembro, dão 1 233 matrículas em novembro, mais 190,1%, e 10 906 no acumulado, mais 71,0%. A diferença é de 93 carros; não encontrámos uma explicação oficial. Também corrigimos os elétricos, que a Reuters tinha posto em mais 41% no mês e mais 49% no ano: a ACAP conta 8 364 ligeiros de passageiros elétricos em novembro, mais 56,6%, com 45,4% do mercado, e 70 542 no acumulado, mais 51,2%. O título e o resumo deste artigo mudam em conformidade.</p>
@@ -90,7 +90,7 @@
     <category>TCMV</category>
     <category>Atualizações</category>
     <category>Portugal</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/comissao-projeto-decisao-tad-dezembro-2026-44-3-1-presenca-passageiros.webp" type="image/webp" length="114812"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/comissao-projeto-decisao-tad-dezembro-2026-44-3-1-presenca-passageiros.webp" type="image/webp" length="31930"/>
     <description>Carta da Comissão de 25/11 fala num projeto de decisão sobre o TAD (ex-FSD) «likely» em dezembro. As notas da 2026.44.3.1 incluem a User Presence Detection.</description>
     <content:encoded><![CDATA[<p>Numa carta assinada a 25 de novembro, divulgada a 30, a Comissão Europeia escreveu que o projeto de decisão sobre o Tesla Assisted Driving, o TAD (ex-FSD), é «likely to be submitted to the Technical Committee Motor Vehicles in December». Nas notas oficiais da atualização 2026.44.3.1, publicadas pelo Not a Tesla App, aparece também uma função nova, a «User Presence Detection», que mantém o carro ligado quando há passageiros na cabina. Uma coisa é política europeia, a outra é software, mas as duas mexem com o que podes esperar do teu carro nas próximas semanas.</p>
 <h2>A carta da Comissão: um projeto de decisão «likely» em dezembro</h2>
@@ -115,7 +115,7 @@
     <category>Superchargers</category>
     <category>Atualizações</category>
     <category>Portugal</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tcmv-possivel-votacao-tad-guarda-reabre-500-kw-atualizacao-2026-44-3-1.webp" type="image/webp" length="67172"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/tcmv-possivel-votacao-tad-guarda-reabre-500-kw-atualizacao-2026-44-3-1.webp" type="image/webp" length="92080"/>
     <description>A agenda do comité europeu põe o TAD (ex-FSD) «com possível votação» a 15 de dezembro. A Guarda já carrega com postos de 500 kW, e a 2026.44.3.1 traz pré-aquecimento manual da bateria.</description>
     <content:encoded><![CDATA[<p>Pela primeira vez, segundo a Reuters, a Comissão Europeia escreveu a palavra votação ao lado do Tesla Assisted Driving, o TAD (ex-FSD): o projeto de agenda da reunião de 15 de dezembro, datado de 24 de novembro, inclui o sistema «com possível votação». A 26 de novembro, dia em que a Reuters deu a notícia, a Tesla começou a distribuir a atualização 2026.44.3.1, que já chegou a um carro em Évora, e na manhã de 27 de novembro os dados oficiais da rede MOBI.E mostravam o Supercharger da Guarda de volta ao serviço, agora com oito postos de 500 kW.</p>
 <h2>A agenda de 15 de dezembro abre a porta a uma votação</h2>
@@ -140,7 +140,7 @@
     <category>TCMV</category>
     <category>Superchargers</category>
     <category>Portugal</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tcmv-15-dezembro-tad-supercharger-guarda-500-kw.webp" type="image/webp" length="121078"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/tcmv-15-dezembro-tad-supercharger-guarda-500-kw.webp" type="image/webp" length="36910"/>
     <description>A Comissão Europeia disse à Reuters que o comité que pode aprovar o TAD (ex-FSD) reúne a 15 de dezembro. Na Guarda, a rede MOBI.E já regista oito postos de 500 kW, ainda fora de serviço.</description>
     <content:encoded><![CDATA[<p>Depois de duas datas diferentes, a Comissão Europeia esclareceu o calendário: um porta-voz disse à Reuters, a 25 de novembro, que a reunião do comité técnico que pode aprovar o Tesla Assisted Driving, o TAD (ex-FSD), em toda a União Europeia passa para 15 de dezembro. No mesmo dia, ao fim da tarde, foi partilhada no X uma captura da página da Tesla do Supercharger da Guarda com oito postos de até 500 kW. A rede pública MOBI.E já regista na estação oito postos novos de 500 kW, mas na manhã de 26 de novembro dava todos os postos da Guarda fora de serviço.</p>
 <h2>A reunião europeia do TAD fica marcada para 15 de dezembro</h2>
@@ -166,7 +166,7 @@
     <category>Itália</category>
     <category>Superchargers</category>
     <category>Portugal</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tcmv-primeira-metade-dezembro-tad-arranca-italia-supercharger-for-business-europa.webp" type="image/webp" length="102992"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/tcmv-primeira-metade-dezembro-tad-arranca-italia-supercharger-for-business-europa.webp" type="image/webp" length="19016"/>
     <description>E-mail atribuído à CSDD letã, divulgado no X, aponta o TCMV para a 1.ª metade de dezembro. O TAD (ex-FSD) chega a Itália com mãos no volante, e abre o 1.º Supercharger for Business neerlandês.</description>
     <content:encoded><![CDATA[<p>Respostas por e-mail atribuídas a duas autoridades nacionais de transportes, divulgadas a 24 de novembro no X por um observador alemão, trazem novas pistas sobre o calendário europeu do Tesla Assisted Driving (TAD, ex-FSD): segundo a resposta atribuída à Letónia, que cita a Comissão Europeia, a reunião do comité técnico passa para a primeira metade de dezembro, e a Finlândia espera uma solução durante o inverno. Nenhuma das duas autoridades publicou estas respostas, e a Comissão não confirmou nova data. No mesmo dia, o Tesla Mag publicou uma declaração do ministério italiano a confirmar que a distribuição do sistema já começou para alguns condutores no país, com regras diferentes das holandesas. À noite, a Tesla anunciou também a abertura do seu primeiro Supercharger for Business nos Países Baixos.</p>
 <h2>Letónia e Finlândia dão sinais sobre a votação do TAD e o inverno</h2>
@@ -193,7 +193,7 @@
     <category>TAD</category>
     <category>Superchargers</category>
     <category>Software</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/acea-outubro-2026-tesla-ue-portugal-tad-dezembro-app-carregamento.webp" type="image/webp" length="85420"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/acea-outubro-2026-tesla-ue-portugal-tad-dezembro-app-carregamento.webp" type="image/webp" length="22076"/>
     <description>A ACEA confirma que a Tesla cresceu 83,5% na UE em outubro e os elétricos atingiram 44,9% em Portugal. A votação do TAD (ex-FSD) segue sem agenda, e a app ganha mais opções nos carregadores.</description>
     <content:encoded><![CDATA[<p>A Associação Europeia de Fabricantes de Automóveis (ACEA) divulgou a 24 de novembro os dados de outubro, ainda provisórios segundo a própria associação: a Tesla subiu 83,5% na União Europeia, e em Portugal os elétricos puros chegaram a quase metade do mercado. A uma semana de 1 de dezembro, a data em que era esperada a reunião europeia de dezembro, a votação europeia do Tesla Assisted Driving (TAD, ex-FSD) continua sem agenda publicada, enquanto a Mercedes-Benz obteve aprovação alemã para um sistema rival. A 24 de novembro, às 00:14 de Lisboa, a Tesla anunciou também mais categorias para reportar problemas nos carregadores através da aplicação.</p>
 <h2>ACEA confirma subida da Tesla e peso dos elétricos em Portugal</h2>
@@ -221,7 +221,7 @@
     <category>Europa</category>
     <category>Model Y</category>
     <category>Alemanha</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/italia-luz-verde-provisoria-tad-12-pais-model-y-tuv-alemanha.webp" type="image/webp" length="124086"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/italia-luz-verde-provisoria-tad-12-pais-model-y-tuv-alemanha.webp" type="image/webp" length="35160"/>
     <description>A 20 de novembro, o ministério italiano deu luz verde à homologação provisória do TAD (ex-FSD). No TÜV-Report 2027, o Model Y voltou a ser o pior modelo na primeira inspeção na Alemanha.</description>
     <content:encoded><![CDATA[<p>A Itália passou a ser, a 20 de novembro, o primeiro dos grandes países da União Europeia a autorizar o Tesla Assisted Driving (TAD, ex-FSD) no seu território. No mesmo dia, a Tesla Europe disse que a distribuição começa em breve, sem indicar data. Em paralelo, o TÜV-Verband apresentou a 18 de novembro o TÜV-Report 2027: na Alemanha, o Model Y voltou a ser o modelo com mais deficiências graves na primeira inspeção.</p>
 <h2>Itália autoriza o TAD, e passa a ser o 12.º país</h2>
@@ -247,7 +247,7 @@
     <category>Incentivos</category>
     <category>Portugal</category>
     <category>Software</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/gruenheide-turnos-extra-model-y-apoio-eletricos-carenciados-2027-atualizacao-2026-44-1.webp" type="image/webp" length="122272"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/gruenheide-turnos-extra-model-y-apoio-eletricos-carenciados-2027-atualizacao-2026-44-1.webp" type="image/webp" length="78742"/>
     <description>Segundo o Handelsblatt, a fábrica alemã que faz Model Y para a Europa falhou a meta de outubro e marcou até seis turnos extra. Candidaturas ao apoio a carenciados só na segunda metade de 2027.</description>
     <content:encoded><![CDATA[<p>A fábrica alemã da Tesla, que faz Model Y para a Europa, vai pôr os trabalhadores a fazer turnos extra até dezembro, segundo o Handelsblatt. A 17 de novembro, soube-se também que o apoio à compra de elétricos para famílias carenciadas não deve aceitar candidaturas antes da segunda metade de 2027. E começou a chegar uma atualização de software que muda a forma como os carregadores aparecem no mapa.</p>
 <h2>Grünheide falhou a meta de outubro e marca turnos extra</h2>
@@ -281,7 +281,7 @@
     <category>TAD</category>
     <category>Europa</category>
     <category>Hungria</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/cybercab-gruenheide-2029-rdw-nova-atualizacao-tad-hungria-testes.webp" type="image/webp" length="100248"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/cybercab-gruenheide-2029-rdw-nova-atualizacao-tad-hungria-testes.webp" type="image/webp" length="59738"/>
     <description>A Tesla anunciou a 16 de novembro 3 mil milhões de euros para fazer o Cybercab em Grünheide a partir de 2029. No mesmo dia, a RDW aprovou mais mudanças ao TAD (ex-FSD).</description>
     <content:encoded><![CDATA[<p>A fábrica alemã da Tesla, que faz Model Y para a Europa, vai crescer, para fazer um carro sem volante nem pedais. A 16 de novembro, a Tesla anunciou um primeiro investimento de cerca de 3 mil milhões de euros em Grünheide, perto de Berlim, para produzir o Cybercab. No mesmo dia, a RDW, o regulador holandês, aprovou uma nova atualização do Tesla Assisted Driving (TAD, ex-FSD), desta vez centrada na atenção do condutor.</p>
 <h2>Grünheide vai fazer o Cybercab a partir de 2029</h2>
@@ -313,7 +313,7 @@
     <category>Software</category>
     <category>Finlândia</category>
     <category>Táxis</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tad-margem-10-donos-2026-39-100-meneva-taxis-helsinquia.webp" type="image/webp" length="68296"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/tad-margem-10-donos-2026-39-100-meneva-taxis-helsinquia.webp" type="image/webp" length="51252"/>
     <description>Donos nos Países Baixos e na Bélgica dizem que a 2026.39.100 já limita a margem do TAD (ex-FSD) a 10% e a repõe a 0%. Em Helsínquia, a Menevä prepara táxis com 100 Model Y.</description>
     <content:encoded><![CDATA[<p>Há dois dias escrevemos que as notas da nova atualização europeia da Tesla falavam só do nome e não diziam nada sobre a velocidade. Agora há donos a contar o que encontraram no carro: a margem acima do limite já está cortada. Na Finlândia, uma das maiores empresas de táxis prepara-se para pôr 100 Model Y a circular com o sistema.</p>
 <h2>A margem de 10% já está nos carros, dizem os donos</h2>
@@ -338,7 +338,7 @@
     <category>Europa</category>
     <category>Software</category>
     <category>Robotaxi</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/tad-chega-ecra-europa-2026-39-100-robotaxi-24-horas.webp" type="image/webp" length="40598"/>
+    <enclosure url="https://teslaligado.pt/img/artigos/tad-chega-ecra-europa-2026-39-100-robotaxi-24-horas.webp" type="image/webp" length="20436"/>
     <description>A atualização 2026.39.100 começa a pôr o Tesla Assisted Driving (TAD, ex-FSD) no ecrã dos Tesla nos países europeus onde o sistema já está aprovado. Nos EUA, o Robotaxi passa a 24 horas.</description>
     <content:encoded><![CDATA[<p>A atualização 2026.39.100 já põe o nome Tesla Assisted Driving (TAD, ex-FSD) no ecrã, nos menus e nas notas de versão dos Tesla nos países europeus onde o sistema está aprovado. As próprias notas da Tesla dizem que esta alteração só muda o nome e o texto, e não muda a forma como as funções se comportam. Na madrugada de 12 de novembro, a conta oficial Robotaxi anunciou que o serviço nos Estados Unidos passa a funcionar 24 horas por dia, em todas as cidades onde já está disponível.</p>
 <h2>O novo nome já está no ecrã</h2>
