@@ -6,8 +6,35 @@
   <atom:link href="https://teslaligado.pt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notícias Tesla, atualizações de software e TAD (ex-FSD) na Europa, em português.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Sun, 06 Dec 2026 19:54:41 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 10:02:09 GMT</lastBuildDate>
   <image><url>https://teslaligado.pt/logo.png</url><title>TeslaLigado</title><link>https://teslaligado.pt/</link></image>
+  <item>
+    <title>TAD 14.3.13 já circula na Europa e há dois novos Superchargers planeados no Norte</title>
+    <link>https://teslaligado.pt/artigos/tad-14-3-13-europa-2026-45-3-1-superchargers-vila-mea-mirandela.html</link>
+    <guid isPermaLink="true">https://teslaligado.pt/artigos/tad-14-3-13-europa-2026-45-3-1-superchargers-vila-mea-mirandela.html</guid>
+    <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
+    <category>TAD</category>
+    <category>2026.45.3.1</category>
+    <category>Superchargers</category>
+    <category>Norte</category>
+    <category>Portugal</category>
+    <enclosure url="https://teslaligado.pt/img/artigos/tad-14-3-13-europa-2026-45-3-1-superchargers-vila-mea-mirandela.webp" type="image/webp" length="91334"/>
+    <description>A Not a Tesla App diz que o TAD (ex-FSD) v14.3.13 está a chegar a carros europeus na 2026.45.3.1, e o Long Range aponta Superchargers planeados em Vila Meã e Mirandela. O TAD continua indisponível cá.</description>
+    <content:encoded><![CDATA[<p>O TAD (ex-FSD) v14.3.13 está a chegar a carros na Europa com a atualização 2026.45.3.1, segundo a Not a Tesla App (NATA), que o noticiou a 7 de dezembro. No mesmo dia, o Long Range escreveu que a Tesla acrescentou ao seu mapa dois Superchargers planeados no Norte de Portugal, em Vila Meã e em Mirandela. Nenhuma das notícias muda hoje o que um dono em Portugal pode usar.</p>
+<h2>TAD v14.3.13 começa a chegar à Europa</h2>
+<p>A página da NATA para a 2026.45.3.1 dá 4 de dezembro de 2026 como data de lançamento e lista o TAD v14.3.13. Segundo o artigo da NATA, a versão está a ser distribuída «to customers» na Europa, e foi vista primeiro pelo @FSDEurope no X. A FSD News encontrou as primeiras publicações de donos a 4 de dezembro, na Dinamarca e nos Países Baixos. A última versão europeia que a FSD News tinha noticiado era a v14.2.2.7.</p>
+<p>Convém pôr isto à escala. Na manhã de 8 de dezembro (hora de Lisboa), a página da NATA mostrava 16 carros com esta versão, 0,1% da frota que o site acompanha. São carros cujos donos os ligam ao site para contribuírem com estatísticas, por isso é uma amostra, e a página não diz em que países estão. A NATA associa o TAD e a v14.3.13 ao HW4, nos Model 3 e Model Y e nas versões mais recentes do Model S e do Model X; o texto das notas não fala de hardware. O RDW, o regulador neerlandês, escreveu em novembro que as atualizações do TAD que aprovou se aplicam a carros com HW4 ou superior.</p>
+<h2>O que traz e o que fica de fora</h2>
+<p>Nas notas, a Tesla diz que melhorou o treino por reforço e o codificador de visão da rede neuronal, e que reescreveu o compilador e o motor de execução de IA, o que dá «20% faster reaction time». Cita ainda melhor resposta a veículos de emergência e pequenos animais, e melhor gestão de semáforos complexos. Depois de uma intervenção, o condutor pode escolher o motivo no ecrã, e a app Assisted Driving mostra a distância sem intervenções e a maior sequência.</p>
+<p>A NATA compara com as notas norte-americanas e diz que na lista europeia faltam, entre outras coisas, a escolha do lugar de estacionamento, o pino «P» no mapa, a correção do lane biasing e um seguimento do olhar melhorado no monitor do condutor. A FSD News confirma que essas funções de estacionamento, lane biasing e monitorização aparecem nas notas norte-americanas e não nas europeias. Quanto ao porquê, a NATA escreve que pode ser regulamentação local ou funções que a Tesla ainda não tem prontas para a Europa; é uma hipótese do site, não uma explicação da Tesla.</p>
+<p>As notas incluem também o pré-condicionamento manual da bateria para carregamento rápido: a Tesla recomenda começar cerca de uma hora antes e diz que, atingida a temperatura, esta se mantém durante trinta minutos. Também se pode iniciar na app, que tem de estar na versão 4.63.0.</p>
+<h2>Vila Meã e Mirandela: planeados, sem datas</h2>
+<p>O Long Range escreve que a Tesla atualizou o mapa no seu site e passou a mostrar Superchargers planeados em Vila Meã, no concelho de Vila Nova de Cerveira, e em Mirandela. O primeiro fica na zona do Hotel Minho, na N13, perto de Valença e da ponte para Tui. O segundo fica junto à A4, entre Vila Real e Bragança, e o Supercharger aberto mais próximo é o de Ribeira de Pena. No supercharge.info, as coordenadas de Vila Meã caem na freguesia de Campos e Vila Meã, em Vila Nova de Cerveira, e não na Vila Meã de Amarante.</p>
+<p>Os dois aparecem no supercharge.info como planeados, com até 500 kW, sem número de postos e sem data de abertura. O Long Range lembra que «planeado» é a fase mais inicial: faltam licenciamento e obra, e a localização pode mudar. O supercharge.info é um projeto da comunidade, não uma fonte oficial da Tesla. Pelas suas contas, que o mapa do Long Range reproduz, Portugal tem 10 Superchargers abertos com 212 postos, 4 em construção e 16 planeados ou em votação. Não conseguimos abrir o mapa da Tesla, por isso não confirmámos que estes dois locais lá aparecem.</p>
+<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
+<p>Se o teu carro mostrar a 2026.45.3.1, isso não quer dizer que o TAD esteja ativo. Portugal não está entre os 12 países onde o sistema é permitido: os Países Baixos e os 11 que reconheceram a aprovação neerlandesa, segundo a heise autos (Bélgica, Croácia, Chéquia, Dinamarca, Estónia, Finlândia, Letónia, Lituânia, Eslováquia, Eslovénia e Itália). O RDW explicou em abril que a aprovação provisória só vale nos Países Baixos até haver decisão europeia, e tem informado os países que a aceitaram. O ponto 4 da agenda do TCMV de 15 de dezembro continua «with possible vote», e o <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia sobre o TAD em Portugal</a> mantém o estado país a país.</p>
+<p>Nos Superchargers, nada do que é novo hoje abre ao público: as duas estações estão só em plano. Quem viaja para a Galiza ou para Trás-os-Montes deve continuar a usar o que existe e a ver no ecrã do carro ou na app se cada estação está a funcionar; o <a class="ilink" href="https://teslaligado.pt/superchargers-portugal.html">guia de Superchargers em Portugal</a> explica que a app mostra a disponibilidade dos postos em tempo real.</p>]]></content:encoded>
+  </item>
   <item>
     <title>França vai votar a favor do TAD a 15 de dezembro, mas a votação ainda não está garantida</title>
     <link>https://teslaligado.pt/artigos/franca-vota-a-favor-tad-15-dezembro-noruega-votacao-por-confirmar.html</link>
@@ -525,32 +552,6 @@
 <p>Portugal continua sem aprovação nacional: em setembro, o Governo recusou reconhecer a decisão da RDW e preferiu esperar pela decisão europeia. O apoio italiano não muda isso, mas aumenta as hipóteses de uma votação europeia, que é o caminho mais provável para o FSD chegar cá. O estado atual está no nosso <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD em Portugal</a>.</p>
 <p>Para quem pagou o FSD num carro com HW3, a decisão de Seul é um sinal de que processos semelhantes podem não ter vida fácil, mas a lei portuguesa e europeia do consumidor é outra.</p>
 <p>Quanto à 2026.38.6.1, a 30 de outubro os registos do TeslaFi e do Teslascope só a mostravam em carros na Austrália e na Nova Zelândia. Quando chegar, o Emergency Drive Away serve só para emergências reais: em qualquer outra situação, a conta pode ser tua. Para o resto, vale o nosso <a class="ilink" href="https://teslaligado.pt/carregar-supercharger-tesla.html">guia de carregamento no Supercharger</a>.</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Apoio de 80% para elétricos ganha detalhes e o FSD já anda nas estradas eslovacas</title>
-    <link>https://teslaligado.pt/artigos/apoio-80-eletricos-detalhes-fsd-eslovaquia-donos.html</link>
-    <guid isPermaLink="true">https://teslaligado.pt/artigos/apoio-80-eletricos-detalhes-fsd-eslovaquia-donos.html</guid>
-    <pubDate>Thu, 29 Oct 2026 08:00:00 GMT</pubDate>
-    <category>Portugal</category>
-    <category>Incentivos</category>
-    <category>FSD</category>
-    <category>Europa</category>
-    <category>Eslováquia</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/apoio-80-eletricos-detalhes-fsd-eslovaquia-donos.webp" type="image/webp" length="43598"/>
-    <description>O Ministério do Ambiente detalhou o apoio de até 80% para os mais carenciados. Na Eslováquia, o FSD (hoje TAD) já chegou aos donos e a Suíça diz que a Tesla nem pediu aprovação.</description>
-    <content:encoded><![CDATA[<p>O apoio de até 80% para os mais carenciados comprarem um elétrico já tem algumas regras escritas, e na Eslováquia o FSD (hoje TAD) saiu do papel e chegou aos donos. Há ainda uma resposta oficial da Suíça que ajuda a perceber como funciona a aprovação país a país.</p>
-<h2>Apoio de até 80%: o que o Ministério já explicou</h2>
-<p>No próprio dia do anúncio no debate do Orçamento do Estado para 2027, o Ministério do Ambiente e Energia juntou detalhes ao ECO. Segundo fonte oficial do ministério citada pelo jornal, o apoio cobre 80% do custo de aquisição sem IVA, desde que o custo não ultrapasse os 15 mil euros. Com abate de um carro a combustíveis fósseis, diz a nota do ministério, &quot;o teto máximo do apoio ao veículo é majorado em mil euros, podendo, por conseguinte, chegar a 16 mil euros&quot;. O programa prevê cerca de 20 mil veículos (&quot;mais de 20 mil&quot;, segundo a Lusa; &quot;até 20 mil&quot;, segundo o ECO) e um apoio até mil euros, sem IVA, para instalar um posto de carregamento.</p>
-<p>As duas formulações não batem certo entre si: a primeira lê-se como um limite ao preço do carro, a segunda como um limite ao valor do apoio. O JN e a CNN Portugal, com informação da tutela e do Governo, leem os 15 mil euros como limite ao apoio. Até haver regulamento, não dá para dizer se algum Tesla pode entrar. Também continua por definir quem conta como carenciado.</p>
-<p>Para a maioria de quem pensa num Tesla, conta mais o outro apoio, o geral, com 50 milhões de euros e &quot;regras semelhantes às do passado&quot;, como <a class="ilink" href="https://teslaligado.pt/artigos/apoios-eletricos-2027-50-milhoes-letonia-csdd-confirma-fsd.html">contámos ontem</a>. O Ministério diz que &quot;os vários calendários de abertura de concurso ainda estão a ser elaborados&quot;.</p>
-<h2>Eslováquia: o FSD já chegou aos donos</h2>
-<p>A Reuters foi a Bratislava ver o Tesla Assisted Driving, o nome europeu do FSD Supervised, em uso. Segundo a Reuters, na Eslováquia custa 99 € por mês em subscrição. No teste, o sistema lidou bem com autoestrada congestionada e entradas de via, mas o dono teve de travar a fundo quando o carro não abrandou perante uma cancela fechada, e teve de assumir o volante quando o carro não entrou num lugar livre de um Supercharger. &quot;É uma tecnologia que ainda está a evoluir, por isso tens mesmo de estar acordado e prestar atenção ao que o carro está a fazer&quot;, disse.</p>
-<p>A Reuters conta também que o clube Tesla Owners Slovakia, com 1.500 membros, esteve em contacto frequente com o Ministério dos Transportes eslovaco depois da aprovação holandesa e organizou um espetáculo de luzes com carros à porta do ministério.</p>
-<h2>Suíça: a Tesla ainda não pediu</h2>
-<p>A revista francesa Tesla Mag enviou a 20 de outubro as mesmas cinco perguntas a 28 países europeus. Segundo a revista, o Gabinete Federal de Estradas suíço (ASTRA) respondeu por escrito a 23 de outubro que, até agora, não recebeu qualquer pedido da Tesla para aprovar o sistema na Suíça. A Tesla Mag explica que a homologação holandesa também não vale automaticamente no país. Na tabela da consulta, Portugal aparece com &quot;sem entrevista nesta fase&quot;. Alemanha, Dinamarca, Irlanda e Noruega recusaram responder.</p>
-<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
-<p>Apoios: ainda não há nada a que te possas candidatar. Se o limite de 15 mil euros for ao preço do carro, nenhum Tesla à venda cá entra no apoio aos carenciados. O mais barato, o Model 3 Tração traseira, custa 37.975 € segundo o nosso <a class="ilink" href="https://teslaligado.pt/precos-tesla-portugal.html">guia de preços</a>. Se for ao valor do apoio, só o regulamento dirá que carros entram.</p>
-<p>FSD: nada muda em Portugal. O Governo recusou a homologação holandesa e o caminho que resta é a votação europeia, que precisa de 15 dos 27 países com 65% da população e que ainda não tem data publicada: a imprensa especializada aponta para dezembro, na próxima reunião do comité. O teste eslovaco mostra o que esperar quando chegar: um sistema que exige atenção constante, pago à parte. O <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD</a> segue o estado país a país.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>
