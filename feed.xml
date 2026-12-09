@@ -6,8 +6,44 @@
   <atom:link href="https://teslaligado.pt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notícias Tesla, atualizações de software e TAD (ex-FSD) na Europa, em português.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Tue, 08 Dec 2026 10:02:09 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 08:39:40 GMT</lastBuildDate>
   <image><url>https://teslaligado.pt/logo.png</url><title>TeslaLigado</title><link>https://teslaligado.pt/</link></image>
+  <item>
+    <title>Holiday Release da Tesla: Grok chega aos Model 3 e Y com Intel, FSD v15 por confirmar</title>
+    <link>https://teslaligado.pt/artigos/tesla-holiday-release-2026-grok-intel-fsd-v15-sem-confirmacao-europa.html</link>
+    <guid isPermaLink="true">https://teslaligado.pt/artigos/tesla-holiday-release-2026-grok-intel-fsd-v15-sem-confirmacao-europa.html</guid>
+    <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Holiday Release</category>
+    <category>Grok</category>
+    <category>FSD v15</category>
+    <category>Model 3</category>
+    <category>Model Y</category>
+    <enclosure url="https://teslaligado.pt/img/artigos/tesla-holiday-release-2026-grok-intel-fsd-v15-sem-confirmacao-europa.webp" type="image/webp" length="51346"/>
+    <description>A Tesla publicou a 8 de dezembro a lista da Holiday Release, «rolling out shortly», sem versão nem países. O FSD v15 não está confirmado para a Europa. O Grok em carros Intel também não.</description>
+    <content:encoded><![CDATA[<p>A Tesla publicou a 8 de dezembro de 2026, às 20:01 UTC (a mesma hora de Lisboa), a lista da «2026 Holiday Release»: «2026 Holiday Release rolling out shortly», seguido de «here&#39;s what to expect». Não dá número de versão do software, data nem países. A lista abre com o FSD v15, e o TAD (ex-FSD), o nome do sistema na Europa, não aparece nela. Para quem tem um Model 3 ou um Model Y em Portugal, o ponto concreto é o Grok nos carros com computador Intel, mas a disponibilidade em Portugal não está confirmada.</p>
+<h2>O que a Tesla lista</h2>
+<p>A Tesla publicou a lista como um artigo no X, na conta @Tesla. As citações em inglês abaixo são do texto dessa publicação, que lemos diretamente a 9 de dezembro; a Electrek descreve a mesma lista. Depois do FSD v15, o resto inclui:</p>
+<ul>
+<li><strong>Grok:</strong> «You can now talk to each of your Grok Bots directly», o Grok envia mensagens de texto com emojis e «Grok is now available for Intel Model 3 &amp; Y vehicles».</li>
+<li><strong>Letra XL:</strong> «Initially available for English in Model 3 &amp; Y, more languages coming later».</li>
+<li><strong>Câmara traseira:</strong> «Rear view camera is now available on Model 3/Y, and rear view remains visible when blind spot cam is on.»</li>
+<li><strong>Ecrã traseiro:</strong> pode ser desligado por completo, além de bloqueado.</li>
+<li><strong>Bancos e espelhos:</strong> ajuste fino pelo ecrã.</li>
+<li><strong>Decalques:</strong> editor de autocolantes no carro, com imagens próprias enviadas pela app, e renderização do carro de melhor qualidade na app.</li>
+<li><strong>Extras:</strong> Santa Mode, o jogo Roadster Stunt Arena, a app como comando dos jogos, HBO Max e Disney+ no Tesla Theater, Spotify AI DJ, o espetáculo de luzes Elf Carnival e um botão para desligar os sons do Toybox.</li>
+</ul>
+<p>A Tesla só nomeia modelos no Grok, na letra XL e na câmara traseira (sempre Model 3 e Model Y). Não diz que países, modelos ou hardware recebem a maior parte dos restantes itens. A NATA indica a disponibilidade que espera, por exemplo só carros AMD para o Santa Mode e o jogo, mas é uma expectativa dela, não da Tesla.</p>
+<h2>FSD v15 e o que fica sem confirmação</h2>
+<p>A Tesla diz que o FSD v15 «Upgrades every part of the end-to-end driving network» e fala em «25x better handling of safety critical cases». A Electrek nota que a Tesla continua sem dar uma base de comparação para esse 25x. A publicação não nomeia países nem hardware. A Tesla já tinha dito a 21 de novembro, também no X, que o v15 estava «now starting to roll out», e o texto dessa publicação também não nomeia países.</p>
+<p>Quem diz onde o v15 está é a NATA: segundo ela, está limitado, por agora, a Model Y com HW4 na América do Norte. É informação da NATA, não da Tesla. Não encontrámos confirmação para a Europa: nas publicações da Tesla Europe no X desde 20 de novembro, que lemos, não há referência ao v15, e a lista de notícias de 2026 do RDW, o regulador neerlandês que aprova o TAD, não tem nenhuma sobre o v15 (a última sobre a Tesla é de 16 de novembro).</p>
+<p>No Grok, a Tesla afirma que está disponível nos Model 3 e Model Y com Intel. O texto da página de suporte do Grok que conseguimos ler, através de um motor de pesquisa (o acesso direto dá erro 403), ainda pede processador AMD, software 2025.26 ou posterior e Conetividade Premium ou Wi-Fi. A página não tem data, por isso a referência mais recente e datada é a publicação de 8 de dezembro. A Tesla Europe anunciou a 16 de fevereiro, no X, que o Grok chegava à Europa, com Portugal na primeira vaga, e o Long Range escreveu nesse dia que era preciso Conetividade Premium e processador AMD Ryzen. A Tesla não diz se os Intel recebem o Grok em Portugal, nem quando, e a lista não indica versão de software. Também não diz em que países chegam o HBO Max, o Disney+ e o Spotify AI DJ.</p>
+<h2>A 2026.45.3.1 continua com poucos carros</h2>
+<p>Na manhã de 9 de dezembro (hora de Lisboa), a página da NATA para a 2026.45.3.1, a versão do TAD v14.3.13, mostrava 18 carros, 0,1% da frota que a NATA acompanha (as estatísticas da página são atribuídas à TeslaFi). Na manhã de 8 de dezembro eram 16. O mapa de disponibilidade da página marca a Dinamarca, a Espanha, a Finlândia, a Hungria, a Itália e os Países Baixos, e Portugal não aparece; mostra onde a NATA viu a versão, não onde o sistema está autorizado. A NATA só a viu em carros HW4. O <a class="ilink" href="https://teslaligado.pt/artigos/tad-14-3-13-europa-2026-45-3-1-superchargers-vila-mea-mirandela.html">artigo de 8 de dezembro</a> explica o que essa versão traz.</p>
+<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
+<p>Ainda não há nada para instalar: a Tesla diz «rolling out shortly» e não deu versão.</p>
+<p>Se tens um Model 3 ou um Model Y mais antigo, a pergunta é o computador. A Tesla explica na página de suporte do Grok como ver se o carro é AMD ou Intel. Com Intel, o anúncio de 8 de dezembro inclui o teu carro no Grok, mas sem data nem países, por isso não contes com ele já. A letra XL, segundo a Tesla, começa só em inglês, por isso num carro com o ecrã em português não há data nem confirmação.</p>
+<p>O FSD v15 e o TAD são coisas diferentes. O v15 não tem países europeus anunciados, e o estado do TAD em Portugal está no <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia sobre o TAD em Portugal</a>.</p>]]></content:encoded>
+  </item>
   <item>
     <title>TAD 14.3.13 já circula na Europa e há dois novos Superchargers planeados no Norte</title>
     <link>https://teslaligado.pt/artigos/tad-14-3-13-europa-2026-45-3-1-superchargers-vila-mea-mirandela.html</link>
@@ -23,7 +59,7 @@
     <content:encoded><![CDATA[<p>O TAD (ex-FSD) v14.3.13 está a chegar a carros na Europa com a atualização 2026.45.3.1, segundo a Not a Tesla App (NATA), que o noticiou a 7 de dezembro. No mesmo dia, o Long Range escreveu que a Tesla acrescentou ao seu mapa dois Superchargers planeados no Norte de Portugal, em Vila Meã e em Mirandela. Nenhuma das notícias muda hoje o que um dono em Portugal pode usar.</p>
 <h2>TAD v14.3.13 começa a chegar à Europa</h2>
 <p>A página da NATA para a 2026.45.3.1 dá 4 de dezembro de 2026 como data de lançamento e lista o TAD v14.3.13. Segundo o artigo da NATA, a versão está a ser distribuída «to customers» na Europa, e foi vista primeiro pelo @FSDEurope no X. A FSD News encontrou as primeiras publicações de donos a 4 de dezembro, na Dinamarca e nos Países Baixos. A última versão europeia que a FSD News tinha noticiado era a v14.2.2.7.</p>
-<p>Convém pôr isto à escala. Na manhã de 8 de dezembro (hora de Lisboa), a página da NATA mostrava 16 carros com esta versão, 0,1% da frota que o site acompanha. São carros cujos donos os ligam ao site para contribuírem com estatísticas, por isso é uma amostra, e a página não diz em que países estão. A NATA associa o TAD e a v14.3.13 ao HW4, nos Model 3 e Model Y e nas versões mais recentes do Model S e do Model X; o texto das notas não fala de hardware. O RDW, o regulador neerlandês, escreveu em novembro que as atualizações do TAD que aprovou se aplicam a carros com HW4 ou superior.</p>
+<p>Convém pôr isto à escala. Na manhã de 8 de dezembro (hora de Lisboa), a página da NATA mostrava 16 carros com esta versão, 0,1% da frota que o site acompanha. As estatísticas da página são atribuídas à TeslaFi, por isso é uma amostra. Segundo o mapa de disponibilidade da página, consultado a 9 de dezembro, estão marcados a Dinamarca, a Espanha, a Finlândia, a Hungria, a Itália e os Países Baixos, e não Portugal. A NATA associa o TAD e a v14.3.13 ao HW4, nos Model 3 e Model Y e nas versões mais recentes do Model S e do Model X; o texto das notas não fala de hardware. O RDW, o regulador neerlandês, escreveu em novembro que as atualizações do TAD que aprovou se aplicam a carros com HW4 ou superior.</p>
 <h2>O que traz e o que fica de fora</h2>
 <p>Nas notas, a Tesla diz que melhorou o treino por reforço e o codificador de visão da rede neuronal, e que reescreveu o compilador e o motor de execução de IA, o que dá «20% faster reaction time». Cita ainda melhor resposta a veículos de emergência e pequenos animais, e melhor gestão de semáforos complexos. Depois de uma intervenção, o condutor pode escolher o motivo no ecrã, e a app Assisted Driving mostra a distância sem intervenções e a maior sequência.</p>
 <p>A NATA compara com as notas norte-americanas e diz que na lista europeia faltam, entre outras coisas, a escolha do lugar de estacionamento, o pino «P» no mapa, a correção do lane biasing e um seguimento do olhar melhorado no monitor do condutor. A FSD News confirma que essas funções de estacionamento, lane biasing e monitorização aparecem nas notas norte-americanas e não nas europeias. Quanto ao porquê, a NATA escreve que pode ser regulamentação local ou funções que a Tesla ainda não tem prontas para a Europa; é uma hipótese do site, não uma explicação da Tesla.</p>
@@ -33,7 +69,8 @@
 <p>Os dois aparecem no supercharge.info como planeados, com até 500 kW, sem número de postos e sem data de abertura. O Long Range lembra que «planeado» é a fase mais inicial: faltam licenciamento e obra, e a localização pode mudar. O supercharge.info é um projeto da comunidade, não uma fonte oficial da Tesla. Pelas suas contas, que o mapa do Long Range reproduz, Portugal tem 10 Superchargers abertos com 212 postos, 4 em construção e 16 planeados ou em votação. Não conseguimos abrir o mapa da Tesla, por isso não confirmámos que estes dois locais lá aparecem.</p>
 <h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
 <p>Se o teu carro mostrar a 2026.45.3.1, isso não quer dizer que o TAD esteja ativo. Portugal não está entre os 12 países onde o sistema é permitido: os Países Baixos e os 11 que reconheceram a aprovação neerlandesa, segundo a heise autos (Bélgica, Croácia, Chéquia, Dinamarca, Estónia, Finlândia, Letónia, Lituânia, Eslováquia, Eslovénia e Itália). O RDW explicou em abril que a aprovação provisória só vale nos Países Baixos até haver decisão europeia, e tem informado os países que a aceitaram. O ponto 4 da agenda do TCMV de 15 de dezembro continua «with possible vote», e o <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia sobre o TAD em Portugal</a> mantém o estado país a país.</p>
-<p>Nos Superchargers, nada do que é novo hoje abre ao público: as duas estações estão só em plano. Quem viaja para a Galiza ou para Trás-os-Montes deve continuar a usar o que existe e a ver no ecrã do carro ou na app se cada estação está a funcionar; o <a class="ilink" href="https://teslaligado.pt/superchargers-portugal.html">guia de Superchargers em Portugal</a> explica que a app mostra a disponibilidade dos postos em tempo real.</p>]]></content:encoded>
+<p>Nos Superchargers, nada do que é novo hoje abre ao público: as duas estações estão só em plano. Quem viaja para a Galiza ou para Trás-os-Montes deve continuar a usar o que existe e a ver no ecrã do carro ou na app se cada estação está a funcionar; o <a class="ilink" href="https://teslaligado.pt/superchargers-portugal.html">guia de Superchargers em Portugal</a> explica que a app mostra a disponibilidade dos postos em tempo real.</p>
+<p><em>Correção (9/12): o texto dizia que a página da NATA não indicava em que países estavam os carros. O mapa de disponibilidade da página mostra a Dinamarca, a Espanha, a Finlândia, a Hungria, a Itália e os Países Baixos, e não Portugal. Corrigimos também a atribuição das estatísticas, que a página indica serem da TeslaFi.</em></p>]]></content:encoded>
   </item>
   <item>
     <title>França vai votar a favor do TAD a 15 de dezembro, mas a votação ainda não está garantida</title>
@@ -525,33 +562,6 @@
 <h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
 <p>Com Abrantes, passam a ser sete as localizações portuguesas anunciadas e ainda sem Supercharger aberto: Loures, Braga, Caldas da Rainha (já em obras), Santarém, Castro Verde, Viseu e Abrantes. Não há data, por isso não planeies viagens a contar com ela. Até lá, as paragens no centro continuam a ser Fátima e Castelo Branco, e as regras de uso estão no nosso <a class="ilink" href="https://teslaligado.pt/carregar-supercharger-tesla.html">guia de carregamento no Supercharger</a>.</p>
 <p>Quanto ao software, ainda não temos registo de qualquer uma das duas versões num carro em Portugal. Como o FSD não está aprovado cá, é de esperar que os Tesla portugueses sigam o ramo dos carros sem FSD, ou seja, a 2026.38.6, mas isto é uma dedução nossa. O estado do FSD está no <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD (ex-FSD) em Portugal</a>. Quando a atualização chegar, o Emergency Drive Away não muda nada nos Superchargers portugueses enquanto a Tesla o limitar aos EUA.</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Itália quer o FSD aprovado depressa na UE e Seul dá razão à Tesla em tribunal</title>
-    <link>https://teslaligado.pt/artigos/italia-apoia-fsd-ue-tribunal-seul-saida-emergencia-supercharger.html</link>
-    <guid isPermaLink="true">https://teslaligado.pt/artigos/italia-apoia-fsd-ue-tribunal-seul-saida-emergencia-supercharger.html</guid>
-    <pubDate>Fri, 30 Oct 2026 08:00:00 GMT</pubDate>
-    <category>FSD</category>
-    <category>Europa</category>
-    <category>Itália</category>
-    <category>Software</category>
-    <category>Tribunais</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/italia-apoia-fsd-ue-tribunal-seul-saida-emergencia-supercharger.webp" type="image/webp" length="34156"/>
-    <description>Salvini quer uma aprovação europeia rápida do Tesla Assisted Driving, um tribunal de Seul rejeitou reembolsos do FSD e a 2026.38.6.1 traz uma saída de emergência no Supercharger.</description>
-    <content:encoded><![CDATA[<p>Três notícias da última quinta-feira mexem com quem conduz um Tesla deste lado da Europa. A Itália mudou de tom sobre o FSD (hoje TAD), um tribunal sul-coreano decidiu a favor da Tesla num processo sobre o que o FSD prometia, e há uma atualização nova com uma função pensada para emergências no Supercharger.</p>
-<h2>Itália passa a apoiar uma aprovação europeia rápida</h2>
-<p>Depois de uma chamada com Elon Musk, o vice-primeiro-ministro e ministro das Infraestruturas e Transportes italiano, Matteo Salvini, escreveu no X a 29 de outubro que a Itália &quot;apoia uma rápida aprovação na UE do Tesla Assisted Driving&quot;, o nome europeu do FSD Supervised.</p>
-<p>Atenção ao que isto não é: a Itália não reconheceu a aprovação neerlandesa da RDW. Continua a contar com a votação no comité técnico europeu de veículos (TCMV). Para passar, essa votação precisa de 15 dos 27 Estados-membros, que representem pelo menos 65% da população da UE, como explica a Electrek. A Itália vale cerca de 13% dessa população (58,9 de 450,6 milhões de habitantes a 1 de janeiro de 2025, segundo o Eurostat). A Alemanha já tinha dito a 6 de outubro que acompanharia o processo de forma construtiva.</p>
-<p>No mesmo dia, a Statens vegvesen, a autoridade rodoviária norueguesa, atualizou a sua página: confirma que não houve votação a 6 de outubro e que, para a reunião de dezembro, ainda não está decidido se haverá voto. Hoje há 10 países da UE com aprovação nacional, sendo a Letónia a mais recente, a 26 de outubro.</p>
-<h2>Seul: o FSD não prometia condução autónoma</h2>
-<p>O Tribunal Distrital Central de Seul rejeitou na quinta-feira a ação de 88 donos que pediam o reembolso total do FSD, segundo a Reuters. O tribunal entendeu que a opção não prometia condução totalmente autónoma sem intervenção humana e que a entrega de funções extra dependia de avanços técnicos e de aprovações dos reguladores, algo que os compradores sabiam que podia demorar.</p>
-<p>A decisão refere ainda que uma atualização recente levou o reconhecimento de semáforos e sinais, e a condução em cidade, a carros mais antigos com o computador HW3. É uma decisão de um tribunal coreano e não vincula ninguém na Europa, mas mostra como um juiz leu o contrato do FSD.</p>
-<h2>2026.38.6.1: sair do Supercharger com o cabo ligado</h2>
-<p>Segundo o Not a Tesla App, a atualização 2026.38.6.1 começou a chegar a 29 de outubro, por agora a muito poucos carros. A novidade mais séria chama-se Emergency Drive Away: deixa engrenar o Drive com o cabo do Supercharger ainda ligado. As notas da Tesla avisam que arrancar assim danifica o carro e o carregador, que o dono pode ter de pagar a reparação e que, ao ativar a função, são enviados à Tesla excertos curtos das câmaras. Há também o Modo Halloween e, no Model 3 com hardware específico, nivelamento dinâmico dos médios.</p>
-<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
-<p>Portugal continua sem aprovação nacional: em setembro, o Governo recusou reconhecer a decisão da RDW e preferiu esperar pela decisão europeia. O apoio italiano não muda isso, mas aumenta as hipóteses de uma votação europeia, que é o caminho mais provável para o FSD chegar cá. O estado atual está no nosso <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD em Portugal</a>.</p>
-<p>Para quem pagou o FSD num carro com HW3, a decisão de Seul é um sinal de que processos semelhantes podem não ter vida fácil, mas a lei portuguesa e europeia do consumidor é outra.</p>
-<p>Quanto à 2026.38.6.1, a 30 de outubro os registos do TeslaFi e do Teslascope só a mostravam em carros na Austrália e na Nova Zelândia. Quando chegar, o Emergency Drive Away serve só para emergências reais: em qualquer outra situação, a conta pode ser tua. Para o resto, vale o nosso <a class="ilink" href="https://teslaligado.pt/carregar-supercharger-tesla.html">guia de carregamento no Supercharger</a>.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>
