@@ -6,8 +6,36 @@
   <atom:link href="https://teslaligado.pt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notícias Tesla, atualizações de software e TAD (ex-FSD) na Europa, em português.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Fri, 11 Dec 2026 10:13:29 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 09:31:49 GMT</lastBuildDate>
   <image><url>https://teslaligado.pt/logo.png</url><title>TeslaLigado</title><link>https://teslaligado.pt/</link></image>
+  <item>
+    <title>Holiday Update 2026.44.25: TeslaFi vê carros europeus e um em Portugal, sem FSD v15</title>
+    <link>https://teslaligado.pt/artigos/holiday-update-2026-44-25-europa-portugal-sem-fsd-v15-tad-14-3-13.html</link>
+    <guid isPermaLink="true">https://teslaligado.pt/artigos/holiday-update-2026-44-25-europa-portugal-sem-fsd-v15-tad-14-3-13.html</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Holiday Update</category>
+    <category>2026.44.25</category>
+    <category>Grok</category>
+    <category>FSD v15</category>
+    <category>TAD</category>
+    <category>2026.45.3.1</category>
+    <enclosure url="https://teslaligado.pt/img/artigos/holiday-update-2026-44-25-europa-portugal-sem-fsd-v15-tad-14-3-13.webp" type="image/webp" length="78712"/>
+    <description>A 2026.44.25 começou a sair a 12 de dezembro e a TeslaFi lista um carro em Portugal. As notas não trazem o FSD v15. Na TeslaFi, a 2026.45.3.1 do TAD já passa os 260 carros, ainda sem Portugal.</description>
+    <content:encoded><![CDATA[<p>A Holiday Update da Tesla começou a chegar a carros de clientes a 12 de dezembro, na versão 2026.44.25, e a TeslaFi lista um carro em Portugal com ela. As notas desta versão não trazem o FSD v15, que a Tesla pôs no topo do anúncio de 8 de dezembro. E o TAD (ex-FSD) na Europa, em 14.3.13, está na 2026.45.3.1, com 268 carros na TeslaFi e 266 na Not a Tesla App (NATA), ainda nenhum em Portugal.</p>
+<h2>A 2026.44.25 já está em carros europeus, e o que traz</h2>
+<p>Segundo a NATA, a 2026.44.25 é de 12 de dezembro. Nas páginas lidas às 8h25 de Lisboa de 14 de dezembro, a TeslaFi mostrava 292 carros com ela, e a NATA 285, 2,3% da frota que acompanha, com 42 por instalar. Dos 292 da TeslaFi, 184 estão em países europeus; os outros 108 estão fora da Europa, sobretudo nos EUA (80) e no Canadá (17). Na TeslaFi, a Alemanha tem 46, o Reino Unido 33, a Suíça 25, a Suécia 15, a França 13, a Noruega 11, a Áustria 9 e a Espanha 4. Portugal tem 1, com computador HW3. A TeslAnt escreve que as primeiras sete instalações foram no Reino Unido, nos EUA e em Portugal, todas em carros HW3 vindos da 2026.44.3.2, mas isso não se consegue confirmar na página pública da TeslaFi.</p>
+<p>O carro em Portugal é um registo da TeslaFi, que não explica como atribui o país. Não encontrámos outra fonte: a Teslascope, nas 30 instalações que regista, e o mapa da NATA não mostram Portugal. Também não se sabe se o carro tem computador Intel ou AMD, nem quando instalou a versão. É uma amostra de carros que partilham dados com a TeslaFi, não um número da Tesla, que não publicou nenhum, e um carro não diz quando a versão chega ao teu.</p>
+<p>As notas que a NATA reproduz listam o Santa Mode e o espetáculo de luzes Elf Carnival, o Grok a ler e enviar mensagens de texto pelo Bluetooth, falar com os Grok Bots, HBO Max e Disney+ no Tesla Theater, Spotify AI DJ e uma app TIDAL redesenhada. A NATA classifica o Grok nos Model 3 e Model Y com Intel como «undocumented»: não está nas notas, mas está no anúncio da Tesla de 8 de dezembro.</p>
+<p>Há limites. O texto XL só funciona com o ecrã em inglês, segundo a própria Tesla. O Spotify AI DJ é «where available». O centro de ajuda da SiriusXM diz que o serviço existe nos EUA, em Porto Rico e no Canadá, e as notas não dizem em que países o HBO Max e o Disney+ funcionam. Segundo a Drive Tesla Canada, com base numa lista partilhada por donos, os carros com Intel não recebem Santa Mode, o jogo Roadster Stunt Arena, o comando de jogos no telemóvel, os decalques, a câmara traseira e lateral em andamento nem os comandos de banco, volante e espelhos no ecrã. Nas etiquetas da NATA, o Santa Mode, a Arena, o comando e os decalques estão marcados como AMD; a câmara traseira e lateral está marcada «TBD», e os comandos de banco, volante e espelhos não têm etiqueta de computador. O rótulo «Disponível mundialmente» da NATA não confirma nada para os carros portugueses.</p>
+<h2>Sem FSD v15, e o que isto esclarece</h2>
+<p>As notas da 2026.44.25 não trazem o FSD v15: não têm secção de FSD. O artigo de <a class="ilink" href="https://teslaligado.pt/artigos/tesla-holiday-release-2026-grok-intel-fsd-v15-sem-confirmacao-europa.html">9 de dezembro</a> reportou a lista da Tesla de 8 de dezembro, que abre com o FSD v15, e tinha no título «FSD v15 por confirmar»; não dizia que os clientes receberiam o v15 nesta versão. O artigo de <a class="ilink" href="https://teslaligado.pt/artigos/tad-14-3-13-mais-120-carros-europa-alemanha-consenso-build-2026-44-25-5.html">10 de dezembro</a> atribuiu à NATA uma build 2026.44.25.5 que, segundo a NATA, combina o FSD v15 com a Holiday Release e parecia limitada a funcionários. Os dois artigos descreveram o que se sabia nesses dias e não erraram. O que se sabe agora é que a Holiday Update chegou a clientes como 2026.44.25, e que as notas desta versão não trazem o v15.</p>
+<p>O v15 aparece noutra versão. A NATA lista a 2026.44.25.6 (FSD 15.1.1) com data de 13 de dezembro, só para Early Access, com 0 carros. A Teslascope, lida às 8h26 de Lisboa de 14 de dezembro, registava 6 instalações, todas HW4: 5 nos EUA e 1 no Canadá, em Model 3 (2), Model Y (3) e Cybertruck (1). Na Europa nenhum carro de cliente tem v15, e quem tem o TAD está na 2026.45.3.1, um número de versão mais alto que a 2026.44.25. A TeslAnt diz que a Tesla não passa carros para trás de ramo e que esses carros precisarão de uma versão posterior para as novidades de Natal. É uma leitura da TeslAnt, não da Tesla.</p>
+<h2>O TAD 14.3.13 já está em 268 carros na TeslaFi, e Portugal continua fora</h2>
+<p>Na 2026.45.3.1, nas páginas lidas às 8h25 de Lisboa, a TeslaFi conta 268 carros e a NATA 266 (2,2%). Na manhã de 13 de dezembro, a TeslaFi mostrava 197. A TeslaFi registou 73 instalações a 13 de dezembro (hora de Chicago, como a página indica). Os países na TeslaFi: Países Baixos 91, Bélgica 45, Dinamarca 41, Finlândia 37, Itália 31, Chéquia 12, Eslovénia 2, Bulgária 2, e um em cada na Estónia, Croácia, Eslováquia, Espanha, Hungria, Reino Unido e EUA. Portugal não aparece. Todos são HW4. A Hungria não reconheceu a aprovação neerlandesa, e o mesmo vale para a Bulgária, a Espanha, o Reino Unido e os EUA: um carro com a versão num destes países não prova que o TAD esteja ativo. A Croácia e a Eslováquia estão entre os países que reconhecem a aprovação, mas ter a versão também não prova, por si, que o TAD esteja ativo.</p>
+<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
+<p>Dos 292 carros da TeslaFi com a 2026.44.25, a maioria (247 de 292) vinha da 2026.44.3.2. A Tesla não deu datas por país, e a Holiday Update sai por fases. Consulta Controlos, Software, e lê as notas do teu carro antes de contares com qualquer função, porque várias dependem do computador (Intel ou AMD) e do idioma.</p>
+<p>Quanto ao FSD v15 e ao TAD, nada muda em Portugal: as notas da 2026.44.25 não trazem o v15, e o TAD continua a depender da reunião do TCMV de amanhã, 15 de dezembro. A reunião começa às 09:00 de Lisboa, e o ponto 4, sobre o TAD, está indicado para as 09:40, «with possible vote», com possível votação. A agenda é de 24 de novembro, e a API do registo de comitologia não mostrava documentos novos sobre o projeto de decisão na manhã de 14 de dezembro. O guia <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">TAD e FSD em Portugal</a> mantém o ponto da situação.</p>]]></content:encoded>
+  </item>
   <item>
     <title>Projeto de decisão do TAD está no registo da UE e um inquérito mostra a Europa dividida</title>
     <link>https://teslaligado.pt/artigos/projeto-decisao-tad-registo-comitologia-inquerito-caliber-2026-45-3-1.html</link>
@@ -528,34 +556,6 @@
 <p>O BTEC não muda o carro que encomendas amanhã. Muda o sítio onde a Tesla testa e desenvolve perto da Giga Berlin, onde se faz o Model Y. Se estás a decidir entre modelos, o <a class="ilink" href="https://teslaligado.pt/model-3-ou-model-y.html">guia Model 3 ou Model Y</a> continua a ser o sítio certo para comparar.</p>
 <p>O Cybercab em exposição reforça o discurso de autonomia, mas não aprova nada em Portugal. Cá o sistema de condução assistida continua sem luz verde: em setembro, o gabinete da Secretaria de Estado da Mobilidade respondeu que não estão reunidas as condições para reconhecer a homologação holandesa e que o Governo prefere esperar pelo quadro europeu. O ponto de situação está no <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD (ex-FSD) em Portugal e na Europa</a>.</p>
 <p>A queixa coreana não se aplica automaticamente a Portugal. O enquadramento é outro. Ainda assim, serve de aviso a quem paga o TAD a contar com uma data: em Portugal o software também se vende sem estar aprovado para uso na estrada. Antes de encomendar, confirma no pedido o que está incluído e lê o <a class="ilink" href="https://teslaligado.pt/comprar-tesla-portugal.html">guia para comprar um Tesla em Portugal</a>.</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>RDW aprova as mudanças ao FSD: novo nome e limite de 10%, e Xangai cresce 10,3%</title>
-    <link>https://teslaligado.pt/artigos/rdw-aprova-tesla-assisted-driving-limite-10-xangai-outubro.html</link>
-    <guid isPermaLink="true">https://teslaligado.pt/artigos/rdw-aprova-tesla-assisted-driving-limite-10-xangai-outubro.html</guid>
-    <pubDate>Wed, 04 Nov 2026 08:00:00 GMT</pubDate>
-    <category>FSD</category>
-    <category>Europa</category>
-    <category>RDW</category>
-    <category>Software</category>
-    <category>Mercado</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/rdw-aprova-tesla-assisted-driving-limite-10-xangai-outubro.webp" type="image/webp" length="37460"/>
-    <description>O regulador holandês aprovou o novo nome e o limite de velocidade de 10% do antigo FSD Supervised. Em Xangai, a Tesla entregou 67.829 carros em outubro.</description>
-    <content:encoded><![CDATA[<p>O que até agora era um compromisso político passou a ser uma decisão do regulador. A RDW, a autoridade holandesa que aprovou o sistema da Tesla em abril, confirmou ontem as alterações ao FSD Supervised: novo nome, limite de velocidade mais apertado e definições mais conservadoras ao ligar o carro. No mesmo dia, os números da fábrica de Xangai, que também exporta para a Europa, mostraram mais um mês de crescimento face ao ano passado.</p>
-<h2>A RDW confirma: Tesla Assisted Driving e no máximo mais 10%</h2>
-<p>Segundo o comunicado da RDW de 3 de novembro, o sistema passa a chamar-se Tesla Assisted Driving (TAD) no ecrã do carro, no manual e em toda a informação para o condutor. A alteração aplica-se aos Tesla com o sistema e com hardware 4.0 (HW4) ou mais recente.</p>
-<p>A mudança com mais efeito prático é na margem de velocidade, a percentagem, escolhida pelo condutor, em que o sistema pode afastar-se do limite em vigor por razões de segurança ou de fluidez do trânsito. Era de até mais 50% e passa a ter um máximo de mais 10%. Além disso, sempre que o carro é ligado, essa margem volta a 0%, e as outras funções ligadas à velocidade ficam desligadas por defeito.</p>
-<p>A RDW sublinha que o nome novo não muda o funcionamento: continua a ser um sistema de ajuda à condução e o condutor continua responsável. As alterações chegam por atualização over the air.</p>
-<h2>Porque é que isto conta para a votação europeia</h2>
-<p>Foi a Tesla que pediu à RDW para avaliar um conjunto de pequenas alterações. O regulador diz que não encontrou efeitos negativos ou inesperados e que a homologação existente continua válida, sem precisar de ser alterada ou alargada. A RDW informou os nove países que reconhecem a aprovação holandesa: Bélgica, Croácia, Chéquia, Dinamarca, Eslovénia, Eslováquia, Estónia, Letónia e Lituânia. Com os Países Baixos, são dez.</p>
-<p>O novo nome e o limite de 10% são as condições que a Alemanha negociou com a Tesla para apoiar a aprovação europeia, como contámos no <a class="ilink" href="https://teslaligado.pt/artigos/alemanha-acordo-tesla-fsd-energia-chegada-app.html">artigo sobre o acordo com Berlim</a>. A decisão para toda a União continua no Comité Técnico de Veículos a Motor (TCMV). A RDW diz que essas conversas são confidenciais e não as comenta. Segundo a Electrek, a votação foi adiada para dezembro, no mínimo, e precisa de maioria qualificada: 15 dos 27 Estados, com pelo menos 65% da população da UE.</p>
-<h2>Xangai: 67.829 carros em outubro</h2>
-<p>Segundo dados preliminares de vendas por grosso da Associação Chinesa de Automóveis de Passageiros citados pela Reuters a 3 de novembro, a Tesla vendeu 67.829 Model 3 e Model Y feitos em Xangai em outubro, incluindo exportações para a Europa, Ásia-Pacífico e Canadá. É mais 10,3% do que em outubro de 2025 e o 12.º mês seguido de subida anual. Face a setembro, mês que fecha um trimestre, houve uma queda de 28,9%.</p>
-<p>A Reuters não separa quantos destes carros seguiram para a Europa.</p>
-<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
-<p>Em Portugal, o sistema continua sem aprovação: o Governo, através da Secretaria de Estado da Mobilidade, recusou reconhecer a homologação da RDW, e Portugal não está na lista de países informados. O ponto de situação está no nosso <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD (ex-FSD) em Portugal e na Europa</a>.</p>
-<p>Se um dia chegar cá, já sabes como vai funcionar: no máximo 10% acima do limite e a margem a zero sempre que ligas o carro. Por exemplo, num troço de autoestrada a 120 km/h e com a margem no máximo, isso dá até 132 km/h, contra até 180 km/h com a margem antiga de 50%. Quem já paga a subscrição noutro país vai ver o novo nome e as definições novas por atualização.</p>
-<p>Para quem quer comprar: a alteração aprovada aplica-se a carros com HW4 ou mais recente. O preço da subscrição na Europa mantém-se nos 99 euros por mês, como está no guia.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>
