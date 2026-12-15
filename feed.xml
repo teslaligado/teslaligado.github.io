@@ -6,8 +6,47 @@
   <atom:link href="https://teslaligado.pt/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Notícias Tesla, atualizações de software e TAD (ex-FSD) na Europa, em português.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Tue, 15 Dec 2026 11:15:42 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 11:46:45 GMT</lastBuildDate>
   <image><url>https://teslaligado.pt/logo.png</url><title>TeslaLigado</title><link>https://teslaligado.pt/</link></image>
+  <item>
+    <title>TAD (ex-FSD): comité da UE votou a favor, falta a Comissão adotar a decisão</title>
+    <link>https://teslaligado.pt/artigos/tad-ex-fsd-comite-ue-votou-a-favor-falta-comissao-adotar-decisao-portugal.html</link>
+    <guid isPermaLink="true">https://teslaligado.pt/artigos/tad-ex-fsd-comite-ue-votou-a-favor-falta-comissao-adotar-decisao-portugal.html</guid>
+    <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+    <category>TAD</category>
+    <category>TCMV</category>
+    <category>Comissão Europeia</category>
+    <category>RDW</category>
+    <category>Portugal</category>
+    <enclosure url="https://teslaligado.pt/img/artigos/tad-ex-fsd-comite-ue-votou-a-favor-falta-comissao-adotar-decisao-portugal.webp" type="image/webp" length="27962"/>
+    <description>A Tesla e, à dpa, uma porta-voz dizem que o comité dos Estados-membros votou a favor do TAD (ex-FSD) a 15/12. Falta a decisão da Comissão, sem data, e o voto não é público.</description>
+    <content:encoded><![CDATA[<p>A 15 de dezembro de 2026, às 10h27 de Lisboa, a conta Tesla Europe, Middle East &amp; Africa escreveu no X: «EU countries have voted to approve Assisted Driving across the continent». Às 10h49, a FAZ publicou o despacho em que a agência alemã dpa, citando uma porta-voz, noticiava que o comité técnico da Comissão, com todos os Estados-membros, se pronunciou a favor de uma aprovação de tipo da UE para o TAD (ex-FSD). Ainda não há decisão da Comissão, não há data para ela e o resultado do voto não é público. Em Portugal, o sistema continua indisponível.</p>
+<h2>O que foi votado, e quem o diz</h2>
+<p>Segundo a Tesla e a dpa, o TCMV, comité técnico dos veículos a motor, votou um projeto de decisão de execução da Comissão que autoriza os Países Baixos a conceder a aprovação de tipo da UE ao sistema, ao abrigo do artigo 39.º do Regulamento (UE) 2018/858. É o documento D120043/01 do registo de comitologia, que já <a class="ilink" href="https://teslaligado.pt/artigos/projeto-decisao-tad-registo-comitologia-inquerito-caliber-2026-45-3-1.html">explicámos a 11 de dezembro</a>. Parte da homologação provisória que a RDW, regulador neerlandês, deu a 10 de abril de 2026. Para passar, precisava de maioria qualificada: pelo menos 15 dos 27 Estados-membros, representando pelo menos 65% da população da UE. É a regra do artigo 16.º do Tratado da União Europeia, que o Regulamento (UE) 182/2011 aplica aos comités no procedimento de exame, e é também o que a dpa refere.</p>
+<p>Quem diz o quê:</p>
+<ul>
+<li><strong>Tesla:</strong> o post das 10h27 e um segundo, cerca de 25 segundos depois, em que diz que o lançamento começa quando a Comissão Europeia publicar a aprovação e que o software está pronto.</li>
+<li><strong>Reuters:</strong> cerca das 10h40 escreveu que a Tesla «won backing from European Union member states». O texto que lemos não dá contagem de votos.</li>
+<li><strong>dpa:</strong> uma porta-voz confirmou o parecer favorável do comité. A FAZ não diz a que entidade pertence, mas a L&#39;essentiel, que publica o despacho da dpa, e a Spiegel identificam-na como porta-voz da Comissão Europeia. Não encontrámos comunicado da Comissão.</li>
+</ul>
+<p>A Tesla fala em «continent», mas o que está em causa é uma aprovação para a UE, ou seja, para os 27 Estados-membros.</p>
+<h2>O que falta antes de chegar aos carros</h2>
+<p>Segundo a dpa, a Comissão tem de adotar o ato de execução que autoriza a RDW. Depois, a RDW concede a aprovação de tipo da UE e a Tesla ativa o sistema por atualização remota. Em abril, a RDW explicou que, se o voto fosse favorável, o sistema passaria a valer em todos os Estados-membros; essa explicação não menciona a decisão da Comissão.</p>
+<p>Às 11h35 de Lisboa, a ficha D120043/01 no registo de comitologia continuava «transmitted», versão 1, atualizada a 10 de dezembro, sem folha de votação nem texto público. Não há documento com o resultado.</p>
+<p>Prazo: não encontrámos nenhum da Comissão. A autoridade finlandesa, a Traficom, escreveu a 11 de novembro que, depois de um voto favorável, a aprovação demora cerca de três semanas a produzir efeito em toda a UE. É uma estimativa de um regulador nacional, não um prazo da Comissão. A Tesla também não deu data.</p>
+<h2>O que ainda não se sabe</h2>
+<ul>
+<li><strong>A contagem.</strong> A reunião foi à porta fechada. A Tesla não disse quantos países votaram a favor, e a Clubic escreve que o detalhe não foi divulgado. Alguns sites falam em «15 de 27» sem fonte; não usamos esse número.</li>
+<li><strong>O voto de Portugal.</strong> Não é público. A 25 de setembro, o gabinete da Secretária de Estado da Mobilidade recusou reconhecer a homologação neerlandesa, citando uma avaliação do IMT. Essa recusa foi sobre o reconhecimento nacional, e não sobre o voto no comité. A 19 de novembro, o Long Range noticiou que o IMT disse não ter documento dessa avaliação. Não encontrámos reação do Governo ou do IMT ao voto de hoje.</li>
+<li><strong>O texto da decisão.</strong> Só existe o projeto, sem texto público, e não sabemos que condições traz.</li>
+<li><strong>As críticas.</strong> A ETSC, organização europeia de segurança rodoviária, diz que a RDW não publicou os critérios de segurança nem os dados dos testes.</li>
+</ul>
+<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
+<p>Hoje não muda nada no teu carro. Existe um voto favorável, segundo a Tesla e a dpa, e falta a decisão que o torna efetivo. O estado país a país está no <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD em Portugal</a>. Nele, Portugal continua «À espera»: o passo final ainda não foi confirmado.</p>
+<p><strong>Que carros:</strong> a RDW escreveu a 16 de novembro que a atualização aprovada se aplica a carros com o computador HW4 ou mais recente. Não encontrámos nenhuma declaração da Tesla sobre os carros com HW3 na Europa.</p>
+<p><strong>Quanto custa:</strong> a página da Tesla nos Países Baixos mostra a subscrição por 99 € por mês. A página da Tesla Portugal diz apenas «Subscrição brevemente», sem preço, e a Tesla não anunciou condições de ativação para Portugal. Não vale a pena subscrever antes de haver uma data.</p>
+<p><strong>Quando:</strong> sem decisão publicada, não há data. Depois dela, a Tesla diz que o lançamento começa assim que a Comissão publicar a aprovação, mas não diz onde primeiro.</p>]]></content:encoded>
+  </item>
   <item>
     <title>Supercharger de Caldas da Rainha abriu com 12 postos e a Holiday Update chega a mais Tesla</title>
     <link>https://teslaligado.pt/artigos/supercharger-caldas-da-rainha-abre-holiday-update-2026-44-25-grok-voz.html</link>
@@ -530,33 +569,6 @@
 <p>Isto não muda o que o teu Tesla faz nas estradas portuguesas. O <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">TAD (ex-FSD) continua sem aprovação em Portugal</a>: em setembro, o gabinete da Secretaria de Estado da Mobilidade respondeu que não estão reunidas as condições para reconhecer a homologação holandesa e que o Governo prefere esperar pelo quadro europeu. Esta atualização está a chegar aos países onde o sistema já pode ser usado. Se um dia chegar cá, o nome no ecrã será Tesla Assisted Driving. O limite de 10% e a margem a zero a cada arranque foram aprovados pela RDW, mas nesta versão ainda não estão documentados nas notas.</p>
 <p>Atualização de 14 de novembro: as notas da 2026.39.100 continuam a falar só do nome e a afirmar que o comportamento não muda, e continuam sem mencionar o limite de 10%. Donos nos Países Baixos e na Bélgica relatam, no entanto, que esta versão já aplica essas regras no carro; a Tesla não o confirmou publicamente. O acompanhamento está no <a class="ilink" href="https://teslaligado.pt/artigos/tad-margem-10-donos-2026-39-100-meneva-taxis-helsinquia.html">artigo de 14 de novembro</a>.</p>
 <p>O Robotaxi a funcionar 24 horas é notícia para quem segue o serviço nos EUA. Não aproxima um serviço semelhante em Portugal nem antecipa a votação europeia.</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Finlândia reconhece o Tesla Assisted Driving e passa a ser o 11.º país</title>
-    <link>https://teslaligado.pt/artigos/finlandia-reconhece-tesla-assisted-driving-11-pais-xangai-exportacoes.html</link>
-    <guid isPermaLink="true">https://teslaligado.pt/artigos/finlandia-reconhece-tesla-assisted-driving-11-pais-xangai-exportacoes.html</guid>
-    <pubDate>Wed, 11 Nov 2026 08:00:00 GMT</pubDate>
-    <category>FSD</category>
-    <category>Europa</category>
-    <category>Finlândia</category>
-    <category>Mercado</category>
-    <enclosure url="https://teslaligado.pt/img/artigos/finlandia-reconhece-tesla-assisted-driving-11-pais-xangai-exportacoes.webp" type="image/webp" length="88288"/>
-    <description>A Traficom reconheceu a aprovação holandesa do antigo FSD Supervised e a Finlândia é o 11.º país europeu onde o sistema pode ser usado. A Tesla diz que a distribuição começa em breve.</description>
-    <content:encoded><![CDATA[<p>A Finlândia passou a permitir o Tesla Assisted Driving, o sistema que até há pouco se chamava FSD Supervised. A Traficom, a autoridade finlandesa de transportes e comunicações, anunciou esta manhã que reconheceu a homologação provisória dada pelo regulador holandês. A Tesla Europe reagiu pouco depois no X a dizer que a distribuição começa em breve.</p>
-<h2>Finlândia reconhece a aprovação holandesa</h2>
-<p>Segundo o comunicado da Traficom de 11 de novembro, a decisão foi tomada a 10 de novembro: o regulador reconheceu a homologação provisória concedida pela autoridade holandesa, o que permite usar o sistema nas estradas finlandesas como ajuda à condução. A Tesla pode começar a oferecê-lo de imediato aos clientes no país.</p>
-<p>Com os Países Baixos e os nove países que o RDW, a 3 de novembro, listou como tendo aceitado a homologação, a Finlândia passa a ser o 11.º, pela nossa conta.</p>
-<p>A Traficom justifica o avanço antes da decisão europeia com as alterações que a Tesla fez ao sistema e com a vontade de deixar os condutores finlandeses conhecê-lo antes do pior do inverno. O especialista Jukka Juhola avisa que o inverno foi tido em conta no desenho e na avaliação, mas que podem surgir limitações quando as câmaras ficam cobertas de neve, lama ou outra sujidade.</p>
-<p>O regulador sublinha também que este reconhecimento não vincula a posição da Finlândia na votação do comité técnico europeu, e lembra que as multas por excesso de velocidade continuam a ser sempre do condutor.</p>
-<h2>O que a Traficom diz que mudou no sistema</h2>
-<p>O comunicado destaca o nome: deixa de haver referência a condução autónoma e o sistema passa a chamar-se Tesla Assisted Driving, também nos materiais em finlandês e sueco. Nas definições de velocidade, o condutor deixa de poder pôr o sistema a manter de forma contínua um excesso de 50%, e as opções que permitem exceder o limite são repostas sempre que o carro volta a ser ligado. Os detalhes das alterações aprovadas pela RDW a 3 de novembro estão no nosso <a class="ilink" href="https://teslaligado.pt/artigos/rdw-aprova-tesla-assisted-driving-limite-10-xangai-outubro.html">artigo sobre o novo nome e o limite de 10%</a>.</p>
-<p>A Traficom diz ainda que espera mais alterações antes da aprovação para toda a UE, que não mudam muito o uso mas ajudam o condutor a manter a atenção. Quanto aos carros finlandeses, a Tesla Europe escreveu no X: &quot;Now approved in Finland. Rollout begins soon&quot;. Não deu data.</p>
-<h2>Contexto: para onde foi a produção de Xangai em outubro</h2>
-<p>A fábrica de Xangai, que também exporta Model 3 e Model Y para a Europa, vendeu por grosso 67.829 carros em outubro, como contámos a 4 de novembro. Os dados da Associação Chinesa de Automóveis de Passageiros (CPCA) publicados a 9 de novembro, citados pela CnEVPost e analisados pela Electrek a 10 de novembro, mostram a divisão: 59.012 foram exportados e 8.817 ficaram no mercado chinês. As exportações valeram 87% do mês, um máximo segundo a CnEVPost. As fontes não dizem quantos carros seguiram para a Europa.</p>
-<h2>O que isto significa para quem tem (ou quer) um Tesla em Portugal</h2>
-<p>A decisão finlandesa não muda nada cá. Portugal continua fora da lista. Em setembro, o gabinete da Secretaria de Estado da Mobilidade respondeu que não estão reunidas as condições para reconhecer a homologação holandesa e que o Governo prefere esperar pelo quadro europeu. A próxima porta é a decisão europeia. A Traficom espera que essa decisão saia durante este inverno, mas não dá data. O ponto de situação está no <a class="ilink" href="https://teslaligado.pt/fsd-portugal.html">guia do TAD (ex-FSD) em Portugal e na Europa</a>.</p>
-<p>Se o sistema um dia chegar a Portugal, será com as regras novas: nome Tesla Assisted Driving, margem de velocidade limitada e reposta a cada arranque. A responsabilidade e as multas continuam a ser de quem conduz, como a Traficom faz questão de lembrar.</p>
-<p>Quanto a Xangai: é uma das fábricas que abastecem a Europa, mas os números de outubro não dizem quantos carros vieram para Portugal. Se estás a pensar encomendar, a data de entrega estimada chega por e-mail minutos depois da encomenda e vai sendo atualizada na conta Tesla, como explica o <a class="ilink" href="https://teslaligado.pt/comprar-tesla-portugal.html">guia para comprar um Tesla em Portugal</a>.</p>]]></content:encoded>
   </item>
 </channel>
 </rss>
